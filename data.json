@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28T06:20:00Z",
+  "asOf": "2026-11-29T06:20:00Z",
   "weather": [
     {
       "city": "London",
@@ -30,11 +30,16 @@
     }
   ],
   "standard": {
-    "date": "Fri 27 Nov",
-    "title": "Get back up, then finish",
-    "quote": "“A setback is a place on the road, not the end of it.”"
+    "date": "Sat 28 Nov",
+    "title": "Generous with your time",
+    "quote": "“Be generous with your time.”"
   },
   "news": [
+    {
+      "k": "air",
+      "h": "Zimbabwe plans a $1.3bn cargo hub at Harare airport, building from early 2027",
+      "s": "NewZimbabwe · 27 Nov"
+    },
     {
       "k": "air",
       "h": "Air Zimbabwe's London route in doubt as Spanish wet-lease partner faces cash crisis",
@@ -64,11 +69,6 @@
       "k": "zim",
       "h": "Ncube orders government and miners to buy 15% of supplies locally from 2027",
       "s": "NewZimbabwe · 20 Nov"
-    },
-    {
-      "k": "zim",
-      "h": "Zimbabwe sees 2027 growth slowing to 3.5% on El Niño drought",
-      "s": "TimesLIVE · 19 Nov"
     },
     {
       "k": "sa",
@@ -214,17 +214,17 @@
       "opp": "v Manchester City",
       "when": "2026-11-29T16:30:00Z"
     },
-    "after": "Next league games to be confirmed"
+    "after": "at Brentford, Wed 2 Dec"
   },
   "lakers": {
-    "pos": "Top of the West",
-    "rec": "15–3",
-    "last": "Lakers 109–94 Jazz",
+    "pos": "2nd in the West",
+    "rec": "15–4",
+    "last": "Spurs 99–96 Lakers",
     "next": {
-      "opp": "at San Antonio Spurs",
-      "when": "2026-11-28T02:30:00Z"
+      "opp": "at Memphis Grizzlies",
+      "when": "2026-11-29T21:00:00Z"
     },
-    "after": "Next game to be confirmed"
+    "after": "v Houston Rockets, Mon 30 Nov"
   },
   "zim": [
     {
@@ -262,6 +262,14 @@
       "comp": "Premier League · Emirates"
     },
     {
+      "label": "Lakers",
+      "a": "Memphis Grizzlies",
+      "b": "Lakers",
+      "start": "2026-11-29T21:00:00Z",
+      "mins": 150,
+      "comp": "NBA"
+    },
+    {
       "label": "Harlequins",
       "a": "Harlequins",
       "b": "Leicester Tigers",
@@ -297,43 +305,59 @@
     {
       "pos": 2,
       "t": "Brighton",
-      "p": 10,
-      "gd": 19,
+      "p": 11,
+      "gd": 17,
       "pts": 22
     },
     {
       "pos": 3,
       "t": "Man City",
-      "p": 10,
+      "p": 11,
       "gd": 8,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 4,
       "t": "Liverpool",
-      "p": 10,
-      "gd": 4,
-      "pts": 18
+      "p": 11,
+      "gd": 8,
+      "pts": 21
     },
     {
       "pos": 5,
-      "t": "Chelsea",
-      "p": 10,
-      "gd": 3,
-      "pts": 16
+      "t": "Brentford",
+      "p": 12,
+      "gd": 13,
+      "pts": 20
     },
     {
       "pos": 6,
-      "t": "Everton",
-      "p": 10,
-      "gd": 2,
-      "pts": 16
+      "t": "Leeds",
+      "p": 12,
+      "gd": 8,
+      "pts": 20
     }
   ],
   "feature": {
     "africa": {
       "title": "Funding this week",
       "items": [
+        {
+          "tag": "Nigeria",
+          "ph": "fund",
+          "mark": "AEON",
+          "h": "Nigerian cyber startup Aeon extends its pre-seed to US$2m",
+          "s": "Launch Africa Ventures and Octerra Capital join lead investor Terra Industries",
+          "m": "Techtrends Kenya · 26 Nov"
+        },
+        {
+          "tag": "South Africa",
+          "ph": "fund",
+          "mark": "LUPA",
+          "h": "South African Lupa Robotics lands a $1.67m seed for robot dexterity AI",
+          "s": "Led by Long Journey Ventures",
+          "m": "Infor Capital · 27 Nov"
+        },
         {
           "tag": "Egypt",
           "ph": "fund",
@@ -365,22 +389,6 @@
           "h": "Lumepay discloses a $6m pre-seed for cross-border payments",
           "s": "South African startup also reports about $10m of capital float",
           "m": "NextBillion · 19 Nov"
-        },
-        {
-          "tag": "South Africa",
-          "ph": "fund",
-          "mark": "CWOLF",
-          "h": "Terra Industries takes a stake in South Africa's Community Wolf",
-          "s": "Undisclosed seed; the WhatsApp crime-reporting tool has 700,000+ users",
-          "m": "Launch Base Africa · 19 Nov"
-        },
-        {
-          "tag": "Pan-Africa",
-          "ph": "fund",
-          "mark": "CIRCLE",
-          "h": "First Circle Capital closes a $26m fund for African fintechs",
-          "s": "Africa Fund I backs early-stage fintech founders",
-          "m": "TechCabal · 18 Nov"
         }
       ]
     },
@@ -391,9 +399,18 @@
           "tag": "Cassava",
           "ph": "zim",
           "mark": "CSVA",
-          "h": "Masiyiwa's Cassava signs an AI deal with Mauritius Telecom",
-          "s": "MoU at Africa Tech Festival covers AI services and the myt Learn platform",
-          "m": "Billionaires.Africa · 19 Nov"
+          "img": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/11/Strive-2.PNG",
+          "h": "Cassava reportedly seeks up to $1bn for Nvidia chips to power African AI",
+          "s": "Reported ask of Middle East and US backers; no deal announced",
+          "m": "Billionaires.Africa · 17 Nov"
+        },
+        {
+          "tag": "Econet",
+          "ph": "zim",
+          "mark": "ECONET",
+          "h": "Budget lets Econet and NetOne defer import VAT on network kit from 1 Jan",
+          "s": "Operators can delay VAT on qualifying equipment, easing upfront cash pressure",
+          "m": "Techzim · 19 Nov"
         },
         {
           "tag": "Simbisa",
@@ -402,14 +419,6 @@
           "h": "Simbisa takes full ownership of Kenyan delivery arm Kutuma for $664k",
           "s": "Buys the last 25%; delivery was 27.4% of Kenyan turnover to June 2026",
           "m": "Techzim · 15 Nov"
-        },
-        {
-          "tag": "Econet",
-          "ph": "zim",
-          "mark": "ECONET",
-          "h": "Econet launches Shona 2.0, saying it answers 80% of support queries",
-          "s": "Ndebele 2.0 is targeted before the end of November; Econet's own claim",
-          "m": "Billionaires.Africa · 12 Nov"
         }
       ]
     },
@@ -417,16 +426,16 @@
       "title": "AI and go-to-market",
       "stories": [
         {
+          "h": "Rox raises $100m Series B at a $1.3bn valuation for AI revenue agents",
+          "s": "Fortune · 11 Nov"
+        },
+        {
+          "h": "Spain's Permut raises €3m seed for conversational AI sales agents",
+          "s": "Tech.eu · 25 Nov"
+        },
+        {
           "h": "Sierra raises $1.75bn at a $30bn valuation as AI customer service takes off",
           "s": "TechCrunch · 23 Nov"
-        },
-        {
-          "h": "OpenAI launches ChatGPT for Sales with 30+ plugins including HubSpot and Gong",
-          "s": "TechWyse · 18 Nov"
-        },
-        {
-          "h": "Anthropic raises $81.3bn in its Nasdaq debut at $83 a share",
-          "s": "Techzim · 19 Nov"
         }
       ],
       "tactics": [
@@ -457,36 +466,12 @@
           "m": "Sun 29 Nov · 13:00"
         },
         {
-          "tag": "Amapiano",
-          "ph": "afro",
-          "img": "https://static.designmynight.com/uploads/2026/11/iLoveIMG_Afrobeats-Meets-Amapiano-at-331-Old-Street-optimised.png",
-          "h": "Afrobeats meets amapiano in Shoreditch, free before midnight (limited)",
-          "s": "The Cornershop · Shoreditch High Street · £11 general",
-          "m": "Fri 27 Nov · 22:00"
-        },
-        {
-          "tag": "Amapiano",
-          "ph": "afro",
-          "img": "https://static.designmynight.com/uploads/2026/10/Ampiano-London-Banner-1200x618-optimised.webp",
-          "h": "Amapiano x Afrobeats party at Big Chill King's Cross",
-          "s": "Big Chill King's Cross · Pentonville Road · £7.70 to £8.80",
-          "m": "Fri 27 Nov · 22:00"
-        },
-        {
           "tag": "Afrobeats",
           "ph": "afro",
-          "mark": "EGG",
-          "h": "Stampede end-of-year party mixes Afrobeats, amapiano, bashment and soca",
-          "s": "Egg London · Vale Royal · £5 to £20 by ticket tier",
-          "m": "Sat 28 Nov · 22:00"
-        },
-        {
-          "tag": "Zimbabwe",
-          "ph": "zim",
-          "mark": "ZIM",
-          "h": "Online research day on life in Zimbabwe and its diaspora",
-          "s": "Online on Zoom · see Eventbrite for price",
-          "m": "Sat 28 Nov · 09:30"
+          "mark": "CORNER",
+          "h": "Afrobeats meets amapiano in Shoreditch, free before midnight",
+          "s": "The Cornershop · 123 Shoreditch High Street · £11 general after midnight",
+          "m": "Fri 4 Dec · 22:00"
         }
       ]
     },
@@ -547,19 +532,19 @@
       "title": "Weekend plans",
       "items": [
         {
-          "tag": "Opening",
+          "tag": "Exhibition",
           "ph": "event",
-          "mark": "LDN",
-          "h": "The London Museum reopens at Smithfield, free to enter",
-          "s": "London Museum · West Smithfield · free",
-          "m": "Opens Sat 28 Nov"
+          "mark": "FRIDA",
+          "h": "Frida: The Making of an Icon at Tate Modern",
+          "s": "Tate Modern · Bankside · on until 3 Jan",
+          "m": "Now showing · this weekend"
         },
         {
           "tag": "Exhibition",
           "ph": "event",
-          "mark": "EYCK",
-          "h": "All ten surviving Van Eyck portraits at the National Gallery",
-          "s": "National Gallery · Trafalgar Square · from £18",
+          "mark": "HOKUSAI",
+          "h": "Hokusai's Thirty-six Views of Mount Fuji at Dulwich Picture Gallery",
+          "s": "Dulwich Picture Gallery · south London · on until 17 Jan",
           "m": "Now showing · this weekend"
         },
         {
@@ -567,7 +552,7 @@
           "ph": "event",
           "mark": "GOLDIN",
           "h": "Nan Goldin at the Hayward Gallery",
-          "s": "Hayward Gallery · Southbank Centre",
+          "s": "Hayward Gallery · Southbank Centre · on until 14 Mar",
           "m": "Now showing · this weekend"
         },
         {
