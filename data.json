@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29T06:20:00Z",
+  "asOf": "2026-11-30T06:20:00Z",
   "weather": [
     {
       "city": "London",
@@ -200,31 +200,31 @@
   ],
   "arsenal": {
     "pos": "1st",
-    "pts": 28,
-    "rec": "9 won, 1 draw, 1 lost",
+    "pts": 29,
+    "rec": "9 won, 2 draws, 1 lost",
     "form": [
       "W",
       "W",
       "W",
-      "W",
+      "D",
       "D"
     ],
-    "last": "Draw 1–1 v Dortmund",
+    "last": "Draw 2–2 v Manchester City",
     "next": {
-      "opp": "v Manchester City",
-      "when": "2026-11-29T16:30:00Z"
+      "opp": "at Brentford",
+      "when": "2026-12-02T20:15:00Z"
     },
-    "after": "at Brentford, Wed 2 Dec"
+    "after": "Fixture to be confirmed"
   },
   "lakers": {
     "pos": "2nd in the West",
-    "rec": "15–4",
-    "last": "Spurs 99–96 Lakers",
+    "rec": "16–4",
+    "last": "Lakers 103–95 at Grizzlies",
     "next": {
-      "opp": "at Memphis Grizzlies",
-      "when": "2026-11-29T21:00:00Z"
+      "opp": "at Houston Rockets",
+      "when": "2026-12-01T00:30:00Z"
     },
-    "after": "v Houston Rockets, Mon 30 Nov"
+    "after": "Fixture to be confirmed"
   },
   "zim": [
     {
@@ -255,19 +255,11 @@
   "fixtures": [
     {
       "label": "Arsenal",
-      "a": "Arsenal",
-      "b": "Manchester City",
-      "start": "2026-11-29T16:30:00Z",
+      "a": "Brentford",
+      "b": "Arsenal",
+      "start": "2026-12-02T20:15:00Z",
       "mins": 115,
-      "comp": "Premier League · Emirates"
-    },
-    {
-      "label": "Lakers",
-      "a": "Memphis Grizzlies",
-      "b": "Lakers",
-      "start": "2026-11-29T21:00:00Z",
-      "mins": 150,
-      "comp": "NBA"
+      "comp": "Premier League · Gtech"
     },
     {
       "label": "Harlequins",
@@ -298,22 +290,22 @@
     {
       "pos": 1,
       "t": "Arsenal",
-      "p": 11,
+      "p": 12,
       "gd": 10,
-      "pts": 28
+      "pts": 29
     },
     {
       "pos": 2,
-      "t": "Brighton",
-      "p": 11,
-      "gd": 17,
-      "pts": 22
+      "t": "Man City",
+      "p": 12,
+      "gd": 8,
+      "pts": 23
     },
     {
       "pos": 3,
-      "t": "Man City",
+      "t": "Brighton",
       "p": 11,
-      "gd": 8,
+      "gd": 17,
       "pts": 22
     },
     {
