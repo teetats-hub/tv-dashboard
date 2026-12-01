@@ -1,577 +1,587 @@
 {
-  "asOf": "2026-11-30T06:20:00Z",
-  "weather": [
-    {
-      "city": "London",
-      "tz": "Europe/London",
-      "now": 6,
-      "hi": 12,
-      "lo": 5,
-      "cond": "Rain clearing",
-      "rain": 95
-    },
-    {
-      "city": "Johannesburg",
-      "tz": "Africa/Johannesburg",
-      "now": 24,
-      "hi": 25,
-      "lo": 16,
-      "cond": "Thunder showers",
-      "rain": 90
-    },
-    {
-      "city": "Harare",
-      "tz": "Africa/Harare",
-      "now": 29,
-      "hi": 29,
-      "lo": 21,
-      "cond": "Partly cloudy",
-      "rain": 32
-    }
-  ],
-  "standard": {
-    "date": "Sat 28 Nov",
-    "title": "Generous with your time",
-    "quote": "“Be generous with your time.”"
+ "asOf": "2026-12-01T06:20:00Z",
+ "weather": [
+  {
+   "city": "London",
+   "tz": "Europe/London",
+   "now": 6,
+   "hi": 12,
+   "lo": 5,
+   "cond": "Rain clearing",
+   "rain": 95
   },
-  "news": [
-    {
-      "k": "air",
-      "h": "Zimbabwe plans a $1.3bn cargo hub at Harare airport, building from early 2027",
-      "s": "NewZimbabwe · 27 Nov"
-    },
-    {
-      "k": "air",
-      "h": "Air Zimbabwe's London route in doubt as Spanish wet-lease partner faces cash crisis",
-      "s": "NewZimbabwe · 25 Nov"
-    },
-    {
-      "k": "zim",
-      "h": "Budget 2027 gives low earners narrow relief as the tax threshold rises to US$150",
-      "s": "AllAfrica · 24 Nov"
-    },
-    {
-      "k": "zim",
-      "h": "Namib Minerals revives the Redwing gold mine with a first pour",
-      "s": "NewZimbabwe · 24 Nov"
-    },
-    {
-      "k": "world",
-      "h": "Gold slips to $3,567 as FTSE 100 dips 0.1% and Nasdaq falls 1.5%",
-      "s": "Marketscreener · 24 Nov"
-    },
-    {
-      "k": "zim",
-      "h": "Banks' nine-month profit falls to ZiG6.5bn (US$242m) as loans grow 48%",
-      "s": "NewZimbabwe · 20 Nov"
-    },
-    {
-      "k": "zim",
-      "h": "Ncube orders government and miners to buy 15% of supplies locally from 2027",
-      "s": "NewZimbabwe · 20 Nov"
-    },
-    {
-      "k": "sa",
-      "h": "Reserve Bank holds at 7.25% on a 4-3 vote and warns it will hike if needed",
-      "s": "EWN · 19 Nov"
-    },
-    {
-      "k": "air",
-      "h": "SAA plans five new African routes and adds more Harare flights in December",
-      "s": "ATTA · 19 Nov"
-    },
-    {
-      "k": "world",
-      "h": "UK inflation rises to 3.6% and the BoE expects a peak near 5% next spring",
-      "s": "ITV News · 18 Nov"
-    }
-  ],
-  "radar": [
-    {
-      "h": "Total Football Academy launches the Bridge Cup to link young players with pro clubs",
-      "s": "NewZimbabwe · 24 Nov"
-    },
-    {
-      "h": "Hardrock FC crowned 2026 Castle Lager Premier Soccer League champions",
-      "s": "NewZimbabwe · 23 Nov"
-    },
-    {
-      "h": "Diaspora remittances set to pass US$3.2bn by year-end",
-      "s": "NewZimbabwe · 19 Nov"
-    },
-    {
-      "h": "Lady Chevrons beat the Netherlands by 33 runs as Ndhlovu hits 74 to reach Super Six",
-      "s": "ICC · 18 Nov"
-    },
-    {
-      "h": "Parliament hails Ropafadzo Mzondo's historic Youth Olympic 200m gold",
-      "s": "Herald · 18 Nov"
-    },
-    {
-      "h": "Chevrons beat Afghanistan by 57 runs for a first multi-Test series win since 2004",
-      "s": "NewZimbabwe · 18 Nov"
-    },
-    {
-      "h": "Warriors thrash Equatorial Guinea 3-0 to sit second in their AFCON qualifying group",
-      "s": "NewZimbabwe · 16 Nov"
-    },
-    {
-      "h": "Simbisa takes full ownership of its Kenyan delivery business for US$664,000",
-      "s": "Techzim · 15 Nov"
-    }
-  ],
-  "markets": {
-    "date": "24 Nov close",
-    "rows": [
-      {
-        "n": "FTSE 100",
-        "v": "10,467.07",
-        "c": -0.13
-      },
-      {
-        "n": "S&P 500",
-        "v": "7,201.09",
-        "c": -0.5
-      },
-      {
-        "n": "JSE All Share (18 Nov)",
-        "v": "106,572",
-        "c": -3.66
-      },
-      {
-        "n": "Gold $/oz",
-        "v": "3,567",
-        "c": -2.8
-      },
-      {
-        "n": "Brent $/bbl",
-        "v": "89.75",
-        "c": 1.0
-      }
-    ]
+  {
+   "city": "Johannesburg",
+   "tz": "Africa/Johannesburg",
+   "now": 24,
+   "hi": 25,
+   "lo": 16,
+   "cond": "Thunder showers",
+   "rain": 90
   },
-  "fx": {
-    "date": "24 Nov close",
-    "rows": [
-      {
-        "p": "GBP → ZAR",
-        "r": "22.90",
-        "c": null
-      },
-      {
-        "p": "GBP → USD",
-        "r": "1.3110",
-        "c": 0.69
-      },
-      {
-        "p": "USD → ZAR",
-        "r": "17.47",
-        "c": null
-      },
-      {
-        "p": "USD → ZiG",
-        "r": "26.56",
-        "c": null
-      }
-    ]
-  },
-  "rates": [
-    {
-      "b": "Bank of England",
-      "d": "Up 0.25 on 5 Nov",
-      "v": "4.00%",
-      "next": "2026-12-17T12:00:00Z",
-      "nextLabel": "17 Dec"
-    },
-    {
-      "b": "SARB repo",
-      "d": "Held on 19 Nov · prime 10.75%",
-      "v": "7.25%",
-      "next": "2027-01-28T13:00:00Z",
-      "nextLabel": "28 Jan"
-    },
-    {
-      "b": "US Fed",
-      "d": "Held on 28 Oct",
-      "v": "3.75–4.00%",
-      "next": "2026-12-09T19:00:00Z",
-      "nextLabel": "9 Dec"
-    }
-  ],
-  "arsenal": {
-    "pos": "1st",
-    "pts": 29,
-    "rec": "9 won, 2 draws, 1 lost",
-    "form": [
-      "W",
-      "W",
-      "W",
-      "D",
-      "D"
-    ],
-    "last": "Draw 2–2 v Manchester City",
-    "next": {
-      "opp": "at Brentford",
-      "when": "2026-12-02T20:15:00Z"
-    },
-    "after": "Fixture to be confirmed"
-  },
-  "lakers": {
-    "pos": "2nd in the West",
-    "rec": "16–4",
-    "last": "Lakers 103–95 at Grizzlies",
-    "next": {
-      "opp": "at Houston Rockets",
-      "when": "2026-12-01T00:30:00Z"
-    },
-    "after": "Fixture to be confirmed"
-  },
-  "zim": [
-    {
-      "t": "Chevrons",
-      "s": "Beat Afghanistan by 57 runs in Sharjah to win the Test series 1-0",
-      "n": "1st ODI v India, Kolkata",
-      "w": "Sun 3 Jan 2027"
-    },
-    {
-      "t": "Sables",
-      "s": "Lost 29–34 to Chile at Stade Chanzy, Angoulême in the Nations Cup",
-      "n": "Next fixture to be confirmed",
-      "w": "Date to be confirmed"
-    },
-    {
-      "t": "Warriors",
-      "s": "Beat Equatorial Guinea 3–0 in Harare; 2nd in Group E on 7 points",
-      "n": "v Sierra Leone, AFCON qualifier",
-      "w": "Wed 24 Mar 2027"
-    },
-    {
-      "t": "Zim players abroad",
-      "s": "Maswanhise and Chirewa both scored in the 3-0 win over Equatorial Guinea",
-      "n": "Club football resumes after the international break",
-      "w": "Sat 21 Nov"
-    }
-  ],
-  "fixtures": [
-    {
-      "label": "Arsenal",
-      "a": "Brentford",
-      "b": "Arsenal",
-      "start": "2026-12-02T20:15:00Z",
-      "mins": 115,
-      "comp": "Premier League · Gtech"
-    },
-    {
-      "label": "Harlequins",
-      "a": "Harlequins",
-      "b": "Leicester Tigers",
-      "start": "2026-12-05T15:05:00Z",
-      "mins": 100,
-      "comp": "Gallagher Prem"
-    },
-    {
-      "label": "Harlequins",
-      "a": "Ospreys",
-      "b": "Harlequins",
-      "start": "2026-12-12T13:00:00Z",
-      "mins": 100,
-      "comp": "Challenge Cup"
-    },
-    {
-      "label": "Harlequins",
-      "a": "Bristol Bears",
-      "b": "Harlequins",
-      "start": "2026-12-20T15:00:00Z",
-      "mins": 100,
-      "comp": "Gallagher Prem"
-    }
-  ],
-  "pl": [
-    {
-      "pos": 1,
-      "t": "Arsenal",
-      "p": 12,
-      "gd": 10,
-      "pts": 29
-    },
-    {
-      "pos": 2,
-      "t": "Man City",
-      "p": 12,
-      "gd": 8,
-      "pts": 23
-    },
-    {
-      "pos": 3,
-      "t": "Brighton",
-      "p": 11,
-      "gd": 17,
-      "pts": 22
-    },
-    {
-      "pos": 4,
-      "t": "Liverpool",
-      "p": 11,
-      "gd": 8,
-      "pts": 21
-    },
-    {
-      "pos": 5,
-      "t": "Brentford",
-      "p": 12,
-      "gd": 13,
-      "pts": 20
-    },
-    {
-      "pos": 6,
-      "t": "Leeds",
-      "p": 12,
-      "gd": 8,
-      "pts": 20
-    }
-  ],
-  "feature": {
-    "africa": {
-      "title": "Funding this week",
-      "items": [
-        {
-          "tag": "Nigeria",
-          "ph": "fund",
-          "mark": "AEON",
-          "h": "Nigerian cyber startup Aeon extends its pre-seed to US$2m",
-          "s": "Launch Africa Ventures and Octerra Capital join lead investor Terra Industries",
-          "m": "Techtrends Kenya · 26 Nov"
-        },
-        {
-          "tag": "South Africa",
-          "ph": "fund",
-          "mark": "LUPA",
-          "h": "South African Lupa Robotics lands a $1.67m seed for robot dexterity AI",
-          "s": "Led by Long Journey Ventures",
-          "m": "Infor Capital · 27 Nov"
-        },
-        {
-          "tag": "Egypt",
-          "ph": "fund",
-          "mark": "NOOR",
-          "h": "Egypt's NoorNation raises $1.05m seed for solar water pumping",
-          "s": "Backed by Linah Farms, Catalyst Fund and KBW Ventures; off-grid farming focus",
-          "m": "Launch Base Africa · 24 Nov"
-        },
-        {
-          "tag": "Africa",
-          "ph": "fund",
-          "mark": "KHAIME",
-          "h": "Khaime lands $500k pre-seed for AI-powered commerce",
-          "s": "Led by Launch Africa Ventures with angels and friends and family",
-          "m": "TechMoran · 23 Nov"
-        },
-        {
-          "tag": "Egypt",
-          "ph": "fund",
-          "mark": "CONNECT",
-          "h": "Egypt's Connect Money raises $3.5m pre-Series A to go regional",
-          "s": "Led by Mohamed Farouk with Algebra and DisrupTech; embedded finance and white-label cards",
-          "m": "Launch Base Africa · 20 Nov"
-        },
-        {
-          "tag": "South Africa",
-          "ph": "fund",
-          "mark": "LUMEPAY",
-          "h": "Lumepay discloses a $6m pre-seed for cross-border payments",
-          "s": "South African startup also reports about $10m of capital float",
-          "m": "NextBillion · 19 Nov"
-        }
-      ]
-    },
-    "zimf": {
-      "title": "Zim founders",
-      "items": [
-        {
-          "tag": "Cassava",
-          "ph": "zim",
-          "mark": "CSVA",
-          "img": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/11/Strive-2.PNG",
-          "h": "Cassava reportedly seeks up to $1bn for Nvidia chips to power African AI",
-          "s": "Reported ask of Middle East and US backers; no deal announced",
-          "m": "Billionaires.Africa · 17 Nov"
-        },
-        {
-          "tag": "Econet",
-          "ph": "zim",
-          "mark": "ECONET",
-          "h": "Budget lets Econet and NetOne defer import VAT on network kit from 1 Jan",
-          "s": "Operators can delay VAT on qualifying equipment, easing upfront cash pressure",
-          "m": "Techzim · 19 Nov"
-        },
-        {
-          "tag": "Simbisa",
-          "ph": "zim",
-          "mark": "SIMB",
-          "h": "Simbisa takes full ownership of Kenyan delivery arm Kutuma for $664k",
-          "s": "Buys the last 25%; delivery was 27.4% of Kenyan turnover to June 2026",
-          "m": "Techzim · 15 Nov"
-        }
-      ]
-    },
-    "ai": {
-      "title": "AI and go-to-market",
-      "stories": [
-        {
-          "h": "Rox raises $100m Series B at a $1.3bn valuation for AI revenue agents",
-          "s": "Fortune · 11 Nov"
-        },
-        {
-          "h": "Spain's Permut raises €3m seed for conversational AI sales agents",
-          "s": "Tech.eu · 25 Nov"
-        },
-        {
-          "h": "Sierra raises $1.75bn at a $30bn valuation as AI customer service takes off",
-          "s": "TechCrunch · 23 Nov"
-        }
-      ],
-      "tactics": [
-        "Open with a recent change at the account, like a new hire or raise. Not your product.",
-        "Ask AI for a prospect’s three likely pains. Lead with the one you can solve.",
-        "Let AI draft, never send. Rewrite the first line so it sounds like you.",
-        "Give every deal a clear “why now”. No why now, no forecast.",
-        "Send the call recap within 10 minutes. Speed beats polish.",
-        "Prospect only where three or more traits match your best recent wins.",
-        "Have a second named contact in every deal by the second meeting."
-      ],
-      "tips": [
-        "Pick partners who already own the customer relationship, not the biggest logos.",
-        "Land one co-sold deal with a new partner inside 90 days.",
-        "Keep deal registration under five minutes or partners stop doing it.",
-        "Track partner-sourced pipeline, not just partner-influenced."
-      ]
-    },
-    "london": {
-      "title": "London this week",
-      "items": [
-        {
-          "tag": "Amapiano",
-          "ph": "afro",
-          "mark": "PIANO",
-          "h": "Piano People: The Last Dance, an amapiano day party at Drumsheds",
-          "s": "Drumsheds · price not listed",
-          "m": "Sun 29 Nov · 13:00"
-        },
-        {
-          "tag": "Afrobeats",
-          "ph": "afro",
-          "mark": "CORNER",
-          "h": "Afrobeats meets amapiano in Shoreditch, free before midnight",
-          "s": "The Cornershop · 123 Shoreditch High Street · £11 general after midnight",
-          "m": "Fri 4 Dec · 22:00"
-        }
-      ]
-    },
-    "collector": {
-      "title": "Watches and fragrance",
-      "items": [
-        {
-          "tag": "Release",
-          "ph": "watch",
-          "h": "Bremont's Supernova Perpetual Calendar GMT Monopusher comes in black DLC",
-          "s": "20 pieces at €35,950 on bracelet or €35,650 on rubber",
-          "m": "Monochrome · 24 Nov",
-          "img": "https://monochrome-watches.com/app/uploads/2026/11/Bremont-Supernova-Perpetual-Calendar-GMT-Monopusher-Black-DLC-1.jpg"
-        },
-        {
-          "tag": "Release",
-          "ph": "watch",
-          "h": "Nodus x Oracle Time Sector II Sport gets a Red Jasper stone dial",
-          "s": "100 pieces, 38mm, US$650",
-          "m": "Monochrome · 20 Nov",
-          "img": "https://monochrome-watches.com/app/uploads/2026/11/Nodus-x-Oracle-Time-Sector-Sport-II-Red-Jasper-1.jpg"
-        },
-        {
-          "tag": "Release",
-          "ph": "watch",
-          "h": "Seiko Marinemaster Save the Ocean HBF003 gets a green dial",
-          "s": "900 pieces at €3,800; on sale from 1 Dec with a 72-hour Calibre 8L45",
-          "m": "Monochrome · 20 Nov",
-          "img": "https://monochrome-watches.com/app/uploads/2026/11/Seiko-Prospex-Marinemaster-1968-Heritage-Save-the-Ocean-Limited-Edition-HBF003-Green-Dial-review-4.jpg"
-        },
-        {
-          "tag": "Fragrance",
-          "ph": "fragrance",
-          "mark": "NOMEN",
-          "h": "Nomenclature adds three Ligatures scents by Frank Voelkl",
-          "s": "Cardamom Milk, Liquid Cotton and Melting Snow; US$245 for 75ml at Aedes",
-          "m": "Now Smell This · 20 Nov"
-        },
-        {
-          "tag": "Release",
-          "ph": "watch",
-          "h": "Hublot adds a Big Bang Denim collection with hand-textured cases",
-          "s": "Four models from CHF 15,400 to CHF 22,400",
-          "m": "Monochrome · 19 Nov",
-          "img": "https://monochrome-watches.com/app/uploads/2026/11/Hublot-Big-Bang-Denim-collection-1.jpg"
-        },
-        {
-          "tag": "Auction",
-          "ph": "auction",
-          "h": "Phillips Geneva XXIV makes CHF 92m, the first live watch sale past $100m",
-          "s": "Top lot an F.P. Journe platinum Résonance Régence at CHF 8.68m",
-          "m": "WatchPro · 10 Nov",
-          "img": "https://www.watchpro.com/cloud/2026/11/10/r_V1_Grey_JPEG-large.jpg"
-        }
-      ]
-    },
-    "weekend": {
-      "title": "Weekend plans",
-      "items": [
-        {
-          "tag": "Exhibition",
-          "ph": "event",
-          "mark": "FRIDA",
-          "h": "Frida: The Making of an Icon at Tate Modern",
-          "s": "Tate Modern · Bankside · on until 3 Jan",
-          "m": "Now showing · this weekend"
-        },
-        {
-          "tag": "Exhibition",
-          "ph": "event",
-          "mark": "HOKUSAI",
-          "h": "Hokusai's Thirty-six Views of Mount Fuji at Dulwich Picture Gallery",
-          "s": "Dulwich Picture Gallery · south London · on until 17 Jan",
-          "m": "Now showing · this weekend"
-        },
-        {
-          "tag": "Exhibition",
-          "ph": "event",
-          "mark": "GOLDIN",
-          "h": "Nan Goldin at the Hayward Gallery",
-          "s": "Hayward Gallery · Southbank Centre · on until 14 Mar",
-          "m": "Now showing · this weekend"
-        },
-        {
-          "tag": "Coffee",
-          "ph": "coffee",
-          "mark": "WH",
-          "h": "WatchHouse on Bermondsey Street, a roaster-run cafe for a south London wander",
-          "s": "199 Bermondsey Street, SE1 · Sat and Sun 08:00–18:00",
-          "m": "Sat 28–Sun 29 Nov · south London pick"
-        },
-        {
-          "tag": "Coffee",
-          "ph": "coffee",
-          "mark": "MALTBY",
-          "h": "WatchHouse's roastery on Maltby Street, tucked under the railway arches",
-          "s": "36 Maltby Street, SE1 · weekend 08:00–18:00, check before you go",
-          "m": "Sat 28–Sun 29 Nov · south London pick"
-        },
-        {
-          "tag": "Coffee",
-          "ph": "coffee",
-          "mark": "CROL",
-          "h": "Crol & Co in Hatcher's Yard, a small independent cafe near London Bridge",
-          "s": "9 Tanner Street, SE1 · listed 09:00–21:00",
-          "m": "Sat 28–Sun 29 Nov · south London pick"
-        }
-      ]
-    }
+  {
+   "city": "Harare",
+   "tz": "Africa/Harare",
+   "now": 29,
+   "hi": 29,
+   "lo": 21,
+   "cond": "Partly cloudy",
+   "rain": 32
   }
+ ],
+ "standard": {
+  "date": "Mon 30 Nov",
+  "title": "One idea at a time",
+  "quote": "“One idea in execution at a time. Park the rest in a list.”"
+ },
+ "news": [
+  {
+   "k": "air",
+   "h": "Air Zimbabwe adds a fourth weekly Harare to London flight for the festive rush",
+   "s": "NewZimbabwe · 1 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Ncube seeks a $2.5bn European bridge loan to clear Zimbabwe's debt arrears",
+   "s": "NewZimbabwe · 30 Nov"
+  },
+  {
+   "k": "sa",
+   "h": "Egypt's Trella raises $22m pre-Series C to grow its freight network",
+   "s": "Disrupt Africa · 30 Nov"
+  },
+  {
+   "k": "zim",
+   "h": "Reserve Bank cuts its policy rate to 25% as inflation holds at 4.25%",
+   "s": "NewZimbabwe · 29 Nov"
+  },
+  {
+   "k": "air",
+   "h": "Zimbabwe plans a $1.3bn cargo hub at Harare airport, building from early 2027",
+   "s": "NewZimbabwe · 27 Nov"
+  },
+  {
+   "k": "sa",
+   "h": "South Africa's Community Wolf lands a Terra Industries-led seed round",
+   "s": "Disrupt Africa · 26 Nov"
+  },
+  {
+   "k": "zim",
+   "h": "Budget 2027 gives low earners narrow relief as the tax threshold rises to US$150",
+   "s": "AllAfrica · 24 Nov"
+  },
+  {
+   "k": "zim",
+   "h": "Namib Minerals revives the Redwing gold mine with a first pour",
+   "s": "NewZimbabwe · 24 Nov"
+  },
+  {
+   "k": "sa",
+   "h": "Reserve Bank holds at 7.25% on a 4-3 vote and warns it will hike if needed",
+   "s": "EWN · 19 Nov"
+  },
+  {
+   "k": "world",
+   "h": "UK inflation rises to 3.6% and the BoE expects a peak near 5% next spring",
+   "s": "ITV News · 18 Nov"
+  }
+ ],
+ "radar": [
+  {
+   "h": "Econet takes the 2026 Superbrand of the Year title in Zimbabwe",
+   "s": "Billionaires.Africa · 30 Nov"
+  },
+  {
+   "h": "Total Football Academy launches the Bridge Cup to link young players with pro clubs",
+   "s": "NewZimbabwe · 24 Nov"
+  },
+  {
+   "h": "Kwekwe's Hardrock win a first league title for the city, beating FC Platinum 1-0",
+   "s": "AllAfrica · 23 Nov"
+  },
+  {
+   "h": "Diaspora remittances set to pass US$3.2bn by year-end",
+   "s": "NewZimbabwe · 19 Nov"
+  },
+  {
+   "h": "Lady Chevrons beat the Netherlands by 33 runs as Ndhlovu hits 74 to reach Super Six",
+   "s": "ICC · 18 Nov"
+  },
+  {
+   "h": "Parliament hails Ropafadzo Mzondo's historic Youth Olympic 200m gold",
+   "s": "Herald · 18 Nov"
+  },
+  {
+   "h": "Chevrons beat Afghanistan by 57 runs for a first multi-Test series win since 2004",
+   "s": "NewZimbabwe · 18 Nov"
+  },
+  {
+   "h": "Warriors thrash Equatorial Guinea 3-0 to lift their AFCON qualifying hopes",
+   "s": "AllAfrica · 16 Nov"
+  }
+ ],
+ "markets": {
+  "date": "24 Nov close",
+  "rows": [
+   {
+    "n": "FTSE 100",
+    "v": "10,467.07",
+    "c": -0.13
+   },
+   {
+    "n": "S&P 500",
+    "v": "7,201.09",
+    "c": -0.5
+   },
+   {
+    "n": "JSE All Share (18 Nov)",
+    "v": "106,572",
+    "c": -3.66
+   },
+   {
+    "n": "Gold $/oz",
+    "v": "3,567",
+    "c": -2.8
+   },
+   {
+    "n": "Brent $/bbl",
+    "v": "89.75",
+    "c": 1.0
+   }
+  ]
+ },
+ "fx": {
+  "date": "24 Nov close",
+  "rows": [
+   {
+    "p": "GBP → ZAR",
+    "r": "22.90",
+    "c": null
+   },
+   {
+    "p": "GBP → USD",
+    "r": "1.3110",
+    "c": 0.69
+   },
+   {
+    "p": "USD → ZAR",
+    "r": "17.47",
+    "c": null
+   },
+   {
+    "p": "USD → ZiG",
+    "r": "26.56",
+    "c": null
+   }
+  ]
+ },
+ "rates": [
+  {
+   "b": "Bank of England",
+   "d": "Up 0.25 on 5 Nov",
+   "v": "4.00%",
+   "next": "2026-12-17T12:00:00Z",
+   "nextLabel": "17 Dec"
+  },
+  {
+   "b": "SARB repo",
+   "d": "Held on 19 Nov · prime 10.75%",
+   "v": "7.25%",
+   "next": "2027-01-28T13:00:00Z",
+   "nextLabel": "28 Jan"
+  },
+  {
+   "b": "US Fed",
+   "d": "Held on 28 Oct",
+   "v": "3.75–4.00%",
+   "next": "2026-12-09T19:00:00Z",
+   "nextLabel": "9 Dec"
+  }
+ ],
+ "arsenal": {
+  "pos": "1st",
+  "pts": 29,
+  "rec": "9 won, 2 draws, 1 lost",
+  "form": [
+   "W",
+   "W",
+   "W",
+   "D",
+   "D"
+  ],
+  "last": "Draw 2–2 v Manchester City",
+  "next": {
+   "opp": "at Brentford",
+   "when": "2026-12-02T20:15:00Z"
+  },
+  "after": "Fixture to be confirmed"
+ },
+ "lakers": {
+  "pos": "2nd in the West",
+  "rec": "16–4",
+  "last": "Lakers 103–95 at Grizzlies",
+  "next": {
+   "opp": "at Houston Rockets",
+   "when": "2026-12-01T00:30:00Z"
+  },
+  "after": "Fixture to be confirmed"
+ },
+ "zim": [
+  {
+   "t": "Chevrons",
+   "s": "Beat Afghanistan by 57 runs in Sharjah to win the Test series 1-0",
+   "n": "1st ODI v India, Kolkata",
+   "w": "Sun 3 Jan 2027"
+  },
+  {
+   "t": "Sables",
+   "s": "Lost 29–34 to Chile at Stade Chanzy, Angoulême in the Nations Cup",
+   "n": "Next fixture to be confirmed",
+   "w": "Date to be confirmed"
+  },
+  {
+   "t": "Warriors",
+   "s": "Beat Equatorial Guinea 3–0 in Harare; 2nd in Group E on 7 points",
+   "n": "v Sierra Leone, AFCON qualifier",
+   "w": "Wed 24 Mar 2027"
+  },
+  {
+   "t": "Zim players abroad",
+   "s": "Maswanhise and Chirewa both scored in the 3-0 win over Equatorial Guinea",
+   "n": "Club football resumes after the international break",
+   "w": "Sat 21 Nov"
+  }
+ ],
+ "fixtures": [
+  {
+   "label": "Arsenal",
+   "a": "Brentford",
+   "b": "Arsenal",
+   "start": "2026-12-02T20:15:00Z",
+   "mins": 115,
+   "comp": "Premier League · Gtech"
+  },
+  {
+   "label": "Harlequins",
+   "a": "Harlequins",
+   "b": "Leicester Tigers",
+   "start": "2026-12-05T15:05:00Z",
+   "mins": 100,
+   "comp": "Gallagher Prem"
+  },
+  {
+   "label": "Harlequins",
+   "a": "Ospreys",
+   "b": "Harlequins",
+   "start": "2026-12-12T13:00:00Z",
+   "mins": 100,
+   "comp": "Challenge Cup"
+  },
+  {
+   "label": "Harlequins",
+   "a": "Bristol Bears",
+   "b": "Harlequins",
+   "start": "2026-12-20T15:00:00Z",
+   "mins": 100,
+   "comp": "Gallagher Prem"
+  }
+ ],
+ "pl": [
+  {
+   "pos": 1,
+   "t": "Arsenal",
+   "p": 12,
+   "gd": 10,
+   "pts": 29
+  },
+  {
+   "pos": 2,
+   "t": "Man City",
+   "p": 12,
+   "gd": 8,
+   "pts": 23
+  },
+  {
+   "pos": 3,
+   "t": "Brighton",
+   "p": 11,
+   "gd": 17,
+   "pts": 22
+  },
+  {
+   "pos": 4,
+   "t": "Liverpool",
+   "p": 11,
+   "gd": 8,
+   "pts": 21
+  },
+  {
+   "pos": 5,
+   "t": "Brentford",
+   "p": 12,
+   "gd": 13,
+   "pts": 20
+  },
+  {
+   "pos": 6,
+   "t": "Leeds",
+   "p": 12,
+   "gd": 8,
+   "pts": 20
+  }
+ ],
+ "feature": {
+  "africa": {
+   "title": "Funding this week",
+   "items": [
+    {
+     "tag": "Egypt",
+     "ph": "fund",
+     "mark": "TRELLA",
+     "img": "https://i0.wp.com/disruptafrica.com/wp-content/uploads/2026/11/Trella.jpg?fit=900%2C482&ssl=1",
+     "h": "Trella lands $22m pre-Series C to grow its freight network",
+     "s": "Led by Beltone Venture Capital and Verod-Kepple Africa Ventures; Maersk also in",
+     "m": "Disrupt Africa · 30 Nov"
+    },
+    {
+     "tag": "Kenya",
+     "ph": "fund",
+     "mark": "AXMED",
+     "h": "Axmed wins a $4.28m Gates grant to supply small pharmacies",
+     "s": "Non-dilutive grant; funds pooled buying of family planning products in Kenya and Nigeria",
+     "m": "Silicon Africa · 29 Nov"
+    },
+    {
+     "tag": "South Africa",
+     "ph": "fund",
+     "mark": "LUPA",
+     "h": "South African Lupa Robotics lands a $1.67m seed for robot dexterity AI",
+     "s": "Led by Long Journey Ventures",
+     "m": "Infor Capital · 27 Nov"
+    },
+    {
+     "tag": "South Africa",
+     "ph": "fund",
+     "mark": "WOLF",
+     "img": "https://i0.wp.com/disruptafrica.com/wp-content/uploads/2026/11/CommunityWolf.jpg?fit=900%2C463&ssl=1",
+     "h": "Community Wolf takes a Terra Industries-led seed for crime alerts",
+     "s": "Amount undisclosed; WhatsApp-based AI structures anonymous crime reports",
+     "m": "Disrupt Africa · 26 Nov"
+    },
+    {
+     "tag": "South Africa",
+     "ph": "fund",
+     "mark": "GOBUDDY",
+     "h": "Gobuddy secures R2m working capital for township deliveries",
+     "s": "About $121,000 revolving facility from Anglo American's Impact Finance Network",
+     "m": "Disrupt Africa · 24 Nov"
+    },
+    {
+     "tag": "Egypt",
+     "ph": "fund",
+     "mark": "NOOR",
+     "h": "Egypt's NoorNation raises $1.05m seed for solar water pumping",
+     "s": "Backed by Linah Farms, Catalyst Fund and KBW Ventures; off-grid farming focus",
+     "m": "Launch Base Africa · 24 Nov"
+    }
+   ]
+  },
+  "zimf": {
+   "title": "Zim founders",
+   "items": [
+    {
+     "tag": "Econet",
+     "ph": "zim",
+     "mark": "ECONET",
+     "h": "Budget lets Econet and NetOne defer import VAT on network kit from 1 Jan",
+     "s": "Operators can delay VAT on qualifying equipment, easing upfront cash pressure",
+     "m": "Techzim · 19 Nov"
+    },
+    {
+     "tag": "Cassava",
+     "ph": "zim",
+     "mark": "CSVA",
+     "img": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/11/Strive-2.PNG",
+     "h": "Cassava reportedly seeks up to $1bn for Nvidia chips to power African AI",
+     "s": "Reported ask of Middle East and US backers; no deal announced",
+     "m": "Billionaires.Africa · 17 Nov"
+    },
+    {
+     "tag": "Econet",
+     "ph": "zim",
+     "mark": "ECONET",
+     "h": "Econet launches Shona 2.0 to power its Yamurai chatbot",
+     "s": "Company says it handles 80% of customer queries in Shona; Ndebele 2.0 due by end of November",
+     "m": "Billionaires.Africa · 12 Nov"
+    }
+   ]
+  },
+  "ai": {
+   "title": "AI and go-to-market",
+   "stories": [
+    {
+     "h": "Salesforce and AWS link business data and AI agents through a new AWS Quick plugin",
+     "s": "SiliconANGLE · 30 Nov"
+    },
+    {
+     "h": "Clay opens its platform to coding agents with a new command line tool",
+     "s": "StartupHub.ai · 29 Nov"
+    },
+    {
+     "h": "Dreamteam raises $53m for an AI-native CRM with named agents for reps",
+     "s": "Agent Unfolded · 21 Nov"
+    }
+   ],
+   "tactics": [
+    "Open with a recent change at the account, like a new hire or raise. Not your product.",
+    "Ask AI for a prospect’s three likely pains. Lead with the one you can solve.",
+    "Let AI draft, never send. Rewrite the first line so it sounds like you.",
+    "Give every deal a clear “why now”. No why now, no forecast.",
+    "Send the call recap within 10 minutes. Speed beats polish.",
+    "Prospect only where three or more traits match your best recent wins.",
+    "Have a second named contact in every deal by the second meeting."
+   ],
+   "tips": [
+    "Pick partners who already own the customer relationship, not the biggest logos.",
+    "Land one co-sold deal with a new partner inside 90 days.",
+    "Keep deal registration under five minutes or partners stop doing it.",
+    "Track partner-sourced pipeline, not just partner-influenced."
+   ]
+  },
+  "london": {
+   "title": "London this week",
+   "items": [
+    {
+     "tag": "Tech",
+     "ph": "event",
+     "mark": "AGENTIC",
+     "h": "One-day conference on agentic AI at the O2",
+     "s": "InterContinental London, The O2 · registration and breakfast from 08:00",
+     "m": "Tue 1 Dec"
+    },
+    {
+     "tag": "Tech",
+     "ph": "event",
+     "mark": "AIJAM",
+     "h": "Six builders demo their AI projects to a room of peers",
+     "s": "Free show-and-tell hosted by The AI Floor · Encode Hub",
+     "m": "Thu 3 Dec"
+    },
+    {
+     "tag": "Afrobeats",
+     "ph": "afro",
+     "mark": "CORNER",
+     "h": "Afrobeats meets amapiano in Shoreditch, free before midnight",
+     "s": "The Cornershop · 123 Shoreditch High Street · £11 general after midnight",
+     "m": "Fri 4 Dec · 22:00"
+    }
+   ]
+  },
+  "collector": {
+   "title": "Watches and fragrance",
+   "items": [
+    {
+     "tag": "Fragrance",
+     "ph": "fragrance",
+     "mark": "NESRINE",
+     "h": "Maison Nesrine bottles an evening on the Bosphorus",
+     "s": "IST 20:18 Eau de Parfum, $220 for 50ml, bergamot and sea salt over plum and oud",
+     "m": "NewBeauty · 30 Nov"
+    },
+    {
+     "tag": "Fragrance",
+     "ph": "fragrance",
+     "mark": "OUTSIDE",
+     "h": "Hourglass founder launches a debut perfume in a crystal sphere",
+     "s": "Outside In Light Language, $260 for 50ml, aldehydes and mandarin over white musk",
+     "m": "NewBeauty · 30 Nov"
+    },
+    {
+     "tag": "Auction",
+     "ph": "auction",
+     "mark": "SOTHEBY",
+     "h": "Sotheby's Geneva has its strongest live watch sale in over a decade",
+     "s": "CHF 26.3m in total; a Patek Sky Moon Tourbillon 5002 made CHF 2.3m",
+     "m": "WatchPro · 19 Nov"
+    },
+    {
+     "tag": "Auction",
+     "ph": "auction",
+     "mark": "CHRISTI",
+     "h": "Christie's posts its biggest single watch sale at CHF 47.8m",
+     "s": "Led by an F.P. Journe pink gold Vagabondage trilogy at CHF 6.71m",
+     "m": "WatchPro · 10 Nov"
+    },
+    {
+     "tag": "Auction",
+     "ph": "auction",
+     "mark": "CARTIER",
+     "h": "Cartier Portico Mystery Clock sets a new Cartier auction record",
+     "s": "CHF 4.8m at Phillips Geneva; a 1945 Patek 1436 chronograph made CHF 6.27m",
+     "m": "WatchPro · 10 Nov"
+    },
+    {
+     "tag": "Auction",
+     "ph": "auction",
+     "h": "Phillips Geneva XXIV makes CHF 92m, the first live watch sale past $100m",
+     "s": "Top lot an F.P. Journe platinum Résonance Régence at CHF 8.68m",
+     "m": "WatchPro · 10 Nov",
+     "img": "https://www.watchpro.com/cloud/2026/11/10/r_V1_Grey_JPEG-large.jpg"
+    }
+   ]
+  },
+  "weekend": {
+   "title": "Weekend plans",
+   "items": [
+    {
+     "tag": "Art",
+     "ph": "event",
+     "mark": "DEPT",
+     "h": "Winter Open Studios at Cockpit Deptford",
+     "s": "18 to 22 Creekside, SE8 · 12:00 to 18:00 both days",
+     "m": "Sat 5 and Sun 6 Dec · Deptford"
+    },
+    {
+     "tag": "Market",
+     "ph": "event",
+     "mark": "NETIL",
+     "h": "Netil Christmas Market under the roof in London Fields",
+     "s": "1 Westgate Street, E8 · 11:00 to 17:00",
+     "m": "Sat 5 Dec · Hackney"
+    },
+    {
+     "tag": "Market",
+     "ph": "event",
+     "mark": "COAL",
+     "h": "Illustrators' Festive Fair at Coal Drops Yard",
+     "s": "Stable Street, N1C · 11:00 to 17:00",
+     "m": "Sat 5 Dec · King's Cross"
+    },
+    {
+     "tag": "Coffee",
+     "ph": "coffee",
+     "mark": "CROL",
+     "h": "Crol & Co in Hatcher's Yard, a small independent cafe near London Bridge",
+     "s": "9 Tanner Street, SE1 · check opening hours before you go",
+     "m": "Weekend · south London pick"
+    },
+    {
+     "tag": "Coffee",
+     "ph": "coffee",
+     "mark": "NOLA",
+     "h": "Single-origin Colombian coffee and iced flat whites in Peckham",
+     "s": "Listed in Time Out's London coffee guide · check opening hours",
+     "m": "Weekend · south London pick"
+    },
+    {
+     "tag": "Coffee",
+     "ph": "coffee",
+     "mark": "MONMTH",
+     "h": "Filter coffee at Monmouth, Borough Market",
+     "s": "Borough Market, SE1 · check weekend hours before you go",
+     "m": "Weekend · near the City"
+    }
+   ]
+  }
+ }
 }
