@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-02T06:20:00Z",
+ "asOf": "2026-12-03T06:19:00Z",
  "weather": [
   {
    "city": "London",
@@ -30,11 +30,26 @@
   }
  ],
  "standard": {
-  "date": "Mon 30 Nov",
-  "title": "One idea at a time",
-  "quote": "“One idea in execution at a time. Park the rest in a list.”"
+  "date": "Wed 2 Dec",
+  "title": "Rise again, then finish",
+  "quote": "“A righteous man falls seven times and rises up again.”"
  },
  "news": [
+  {
+   "k": "zim",
+   "h": "Cabinet sets up a committee to probe why mobile data costs so much",
+   "s": "Zimbabwe Situation · 2 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Mutapa fund takes 63% of Sable Chemicals as Masawara is diluted",
+   "s": "Herald · 2 Dec"
+  },
+  {
+   "k": "sa",
+   "h": "LoftyInc Capital closes its Alpha Fund above $60m with FMO as anchor",
+   "s": "Disrupt Africa · 1 Dec"
+  },
   {
    "k": "air",
    "h": "Air Zimbabwe adds a fourth weekly Harare to London flight for the festive rush",
@@ -56,29 +71,14 @@
    "s": "NewZimbabwe · 29 Nov"
   },
   {
+   "k": "zim",
+   "h": "RBZ pushes its new foreign exchange system launch back to Q1 2027",
+   "s": "NewZimbabwe · 28 Nov"
+  },
+  {
    "k": "air",
    "h": "Zimbabwe plans a $1.3bn cargo hub at Harare airport, building from early 2027",
    "s": "NewZimbabwe · 27 Nov"
-  },
-  {
-   "k": "sa",
-   "h": "South Africa's Community Wolf lands a Terra Industries-led seed round",
-   "s": "Disrupt Africa · 26 Nov"
-  },
-  {
-   "k": "zim",
-   "h": "Budget 2027 gives low earners narrow relief as the tax threshold rises to US$150",
-   "s": "AllAfrica · 24 Nov"
-  },
-  {
-   "k": "zim",
-   "h": "Namib Minerals revives the Redwing gold mine with a first pour",
-   "s": "NewZimbabwe · 24 Nov"
-  },
-  {
-   "k": "sa",
-   "h": "Reserve Bank holds at 7.25% on a 4-3 vote and warns it will hike if needed",
-   "s": "EWN · 19 Nov"
   },
   {
    "k": "world",
@@ -88,8 +88,20 @@
  ],
  "radar": [
   {
+   "h": "Zimbabwe striker Ngwenya courted by European and MLS clubs ahead of January",
+   "s": "NewZimbabwe · 3 Dec"
+  },
+  {
+   "h": "Okocha and Kluivert to headline the Hardrock FC awards and business dinner",
+   "s": "NewZimbabwe · 3 Dec"
+  },
+  {
    "h": "Econet takes the 2026 Superbrand of the Year title in Zimbabwe",
    "s": "Billionaires.Africa · 30 Nov"
+  },
+  {
+   "h": "Mosi-Oa-Tunya Cricket Ground hosts its first match ahead of the 2027 World Cup",
+   "s": "NewZimbabwe · 27 Nov"
   },
   {
    "h": "Total Football Academy launches the Bridge Cup to link young players with pro clubs",
@@ -102,22 +114,6 @@
   {
    "h": "Diaspora remittances set to pass US$3.2bn by year-end",
    "s": "NewZimbabwe · 19 Nov"
-  },
-  {
-   "h": "Lady Chevrons beat the Netherlands by 33 runs as Ndhlovu hits 74 to reach Super Six",
-   "s": "ICC · 18 Nov"
-  },
-  {
-   "h": "Parliament hails Ropafadzo Mzondo's historic Youth Olympic 200m gold",
-   "s": "Herald · 18 Nov"
-  },
-  {
-   "h": "Chevrons beat Afghanistan by 57 runs for a first multi-Test series win since 2004",
-   "s": "NewZimbabwe · 18 Nov"
-  },
-  {
-   "h": "Warriors thrash Equatorial Guinea 3-0 to lift their AFCON qualifying hopes",
-   "s": "AllAfrica · 16 Nov"
   }
  ],
  "markets": {
@@ -200,29 +196,29 @@
  ],
  "arsenal": {
   "pos": "1st",
-  "pts": 29,
-  "rec": "9 won, 2 draws, 1 lost",
+  "pts": 30,
+  "rec": "9 won, 3 draws, 1 lost",
   "form": [
    "W",
    "W",
-   "W",
+   "D",
    "D",
    "D"
   ],
-  "last": "Draw 2–2 v Manchester City",
+  "last": "Draw 1–1 at Brentford",
   "next": {
-   "opp": "at Brentford",
-   "when": "2026-12-02T20:15:00Z"
+   "opp": "at Tottenham",
+   "when": "2026-12-06T16:30:00Z"
   },
   "after": "Fixture to be confirmed"
  },
  "lakers": {
-  "pos": "2nd in the West",
-  "rec": "16–4",
-  "last": "Lakers 103–95 at Grizzlies",
+  "pos": "Tied at the top in the West",
+  "rec": "17–5",
+  "last": "Lakers 129–123 at Pelicans",
   "next": {
-   "opp": "at Houston Rockets",
-   "when": "2026-12-01T00:30:00Z"
+   "opp": "at Oklahoma City Thunder",
+   "when": "2026-12-07T00:00:00Z"
   },
   "after": "Fixture to be confirmed"
  },
@@ -254,20 +250,28 @@
  ],
  "fixtures": [
   {
-   "label": "Arsenal",
-   "a": "Brentford",
-   "b": "Arsenal",
-   "start": "2026-12-02T20:15:00Z",
-   "mins": 115,
-   "comp": "Premier League · Gtech"
-  },
-  {
    "label": "Harlequins",
    "a": "Harlequins",
    "b": "Leicester Tigers",
    "start": "2026-12-05T15:05:00Z",
    "mins": 100,
    "comp": "Gallagher Prem"
+  },
+  {
+   "label": "Arsenal",
+   "a": "Tottenham",
+   "b": "Arsenal",
+   "start": "2026-12-06T16:30:00Z",
+   "mins": 115,
+   "comp": "Premier League"
+  },
+  {
+   "label": "Lakers",
+   "a": "Thunder",
+   "b": "Lakers",
+   "start": "2026-12-07T00:00:00Z",
+   "mins": 150,
+   "comp": "NBA"
   },
   {
    "label": "Harlequins",
@@ -290,44 +294,44 @@
   {
    "pos": 1,
    "t": "Arsenal",
-   "p": 12,
+   "p": 13,
    "gd": 10,
-   "pts": 29
+   "pts": 30
   },
   {
    "pos": 2,
    "t": "Man City",
-   "p": 12,
-   "gd": 8,
-   "pts": 23
+   "p": 13,
+   "gd": 10,
+   "pts": 26
   },
   {
    "pos": 3,
-   "t": "Brighton",
-   "p": 11,
-   "gd": 17,
-   "pts": 22
+   "t": "Liverpool",
+   "p": 13,
+   "gd": 9,
+   "pts": 25
   },
   {
    "pos": 4,
-   "t": "Liverpool",
-   "p": 11,
-   "gd": 8,
-   "pts": 21
+   "t": "Brighton",
+   "p": 13,
+   "gd": 16,
+   "pts": 23
   },
   {
    "pos": 5,
-   "t": "Brentford",
-   "p": 12,
-   "gd": 13,
-   "pts": 20
+   "t": "Bournemouth",
+   "p": 13,
+   "gd": 5,
+   "pts": 22
   },
   {
    "pos": 6,
-   "t": "Leeds",
-   "p": 12,
-   "gd": 8,
-   "pts": 20
+   "t": "Brentford",
+   "p": 13,
+   "gd": 13,
+   "pts": 21
   }
  ],
  "feature": {
@@ -335,54 +339,55 @@
    "title": "Funding this week",
    "items": [
     {
-     "tag": "Egypt",
+     "tag": "Algeria",
      "ph": "fund",
-     "mark": "TRELLA",
-     "img": "https://i0.wp.com/disruptafrica.com/wp-content/uploads/2026/11/Trella.jpg?fit=900%2C482&ssl=1",
-     "h": "Trella lands $22m pre-Series C to grow its freight network",
-     "s": "Led by Beltone Venture Capital and Verod-Kepple Africa Ventures; Maersk also in",
-     "m": "Disrupt Africa · 30 Nov"
+     "mark": "TALENT",
+     "img": "https://entarabi.com/wp-content/uploads/2026/12/Team.png",
+     "h": "Algerian HR software firm Talenteo closes a six-figure seed top-up",
+     "s": "Takes total funding past $1m; Madica, FrontEnd Ventures and 216 Capital back it",
+     "m": "Entarabi · 2 Dec"
     },
     {
-     "tag": "Kenya",
+     "tag": "Nigeria",
      "ph": "fund",
-     "mark": "AXMED",
-     "h": "Axmed wins a $4.28m Gates grant to supply small pharmacies",
-     "s": "Non-dilutive grant; funds pooled buying of family planning products in Kenya and Nigeria",
-     "m": "Silicon Africa · 29 Nov"
+     "mark": "CHOW",
+     "h": "Chowdeck lands $21m Series B to push delivery across Africa",
+     "s": "Co-led by Novastar Ventures and Norrsken22; TLcom and Endeavor Catalyst join",
+     "m": "TechCabal · 1 Dec"
+    },
+    {
+     "tag": "Pan-Africa",
+     "ph": "fund",
+     "mark": "LOFTY",
+     "img": "https://disruptafrica.com/wp-content/uploads/2026/12/LoftyInc_Capital_Team_Alpha_Fund_Final_Close_2026.jpg",
+     "h": "LoftyInc Capital closes its Alpha Fund above $60m",
+     "s": "FMO anchored the fund; IFC, Proparco and Bpifrance also back it",
+     "m": "Disrupt Africa · 1 Dec"
     },
     {
      "tag": "South Africa",
      "ph": "fund",
-     "mark": "LUPA",
-     "h": "South African Lupa Robotics lands a $1.67m seed for robot dexterity AI",
-     "s": "Led by Long Journey Ventures",
-     "m": "Infor Capital · 27 Nov"
+     "mark": "HYPER",
+     "h": "South Africa's Hyperion raises $1.5m seed for enterprise AI",
+     "s": "Built for African businesses; the lead investor was not disclosed",
+     "m": "Tech In Africa · 30 Nov"
     },
     {
-     "tag": "South Africa",
+     "tag": "Ethiopia",
      "ph": "fund",
-     "mark": "WOLF",
-     "img": "https://i0.wp.com/disruptafrica.com/wp-content/uploads/2026/11/CommunityWolf.jpg?fit=900%2C463&ssl=1",
-     "h": "Community Wolf takes a Terra Industries-led seed for crime alerts",
-     "s": "Amount undisclosed; WhatsApp-based AI structures anonymous crime reports",
+     "mark": "DODAI",
+     "img": "https://www.techinafrica.com/wp-content/uploads/2026/11/image-125.png",
+     "h": "Dodai stretches its Series A to $16m with Tokyo Gas backing",
+     "s": "$3m extension funds more battery-swap stations in Addis Ababa",
+     "m": "Tech In Africa · 27 Nov"
+    },
+    {
+     "tag": "Nigeria",
+     "ph": "fund",
+     "mark": "AEON",
+     "h": "Nigerian cyber startup Aeon doubles its pre-seed to $2m",
+     "s": "$1m extension from Launch Africa Ventures and Octerra Capital",
      "m": "Disrupt Africa · 26 Nov"
-    },
-    {
-     "tag": "South Africa",
-     "ph": "fund",
-     "mark": "GOBUDDY",
-     "h": "Gobuddy secures R2m working capital for township deliveries",
-     "s": "About $121,000 revolving facility from Anglo American's Impact Finance Network",
-     "m": "Disrupt Africa · 24 Nov"
-    },
-    {
-     "tag": "Egypt",
-     "ph": "fund",
-     "mark": "NOOR",
-     "h": "Egypt's NoorNation raises $1.05m seed for solar water pumping",
-     "s": "Backed by Linah Farms, Catalyst Fund and KBW Ventures; off-grid farming focus",
-     "m": "Launch Base Africa · 24 Nov"
     }
    ]
   },
@@ -390,12 +395,21 @@
    "title": "Zim founders",
    "items": [
     {
+     "tag": "Procode",
+     "ph": "zim",
+     "mark": "PROCODE",
+     "h": "Zimbabwean fintech Procode raises $30,000 to tokenise VFEX securities",
+     "s": "Pre-seed from a Zimbabwean bank CEO who joins the board; in the SEC regulatory sandbox",
+     "m": "Tech In Africa · 2 Dec"
+    },
+    {
      "tag": "Econet",
      "ph": "zim",
      "mark": "ECONET",
-     "h": "Budget lets Econet and NetOne defer import VAT on network kit from 1 Jan",
-     "s": "Operators can delay VAT on qualifying equipment, easing upfront cash pressure",
-     "m": "Techzim · 19 Nov"
+     "img": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/11/IMG_8536.PNG",
+     "h": "Econet crowned overall Superbrand of the Year at Zimbabwe marketing awards",
+     "s": "Four recognitions at the Marketers Association of Zimbabwe awards on 27 Nov",
+     "m": "Billionaires.Africa · 30 Nov"
     },
     {
      "tag": "Cassava",
@@ -405,14 +419,6 @@
      "h": "Cassava reportedly seeks up to $1bn for Nvidia chips to power African AI",
      "s": "Reported ask of Middle East and US backers; no deal announced",
      "m": "Billionaires.Africa · 17 Nov"
-    },
-    {
-     "tag": "Econet",
-     "ph": "zim",
-     "mark": "ECONET",
-     "h": "Econet launches Shona 2.0 to power its Yamurai chatbot",
-     "s": "Company says it handles 80% of customer queries in Shona; Ndebele 2.0 due by end of November",
-     "m": "Billionaires.Africa · 12 Nov"
     }
    ]
   },
@@ -420,16 +426,16 @@
    "title": "AI and go-to-market",
    "stories": [
     {
-     "h": "Salesforce and AWS link business data and AI agents through a new AWS Quick plugin",
-     "s": "SiliconANGLE · 30 Nov"
+     "h": "Salesforce and OpenAI launch ChatGPTforce to put CRM updates inside ChatGPT",
+     "s": "Salesforce · 2 Dec"
     },
     {
-     "h": "Clay opens its platform to coding agents with a new command line tool",
-     "s": "StartupHub.ai · 29 Nov"
+     "h": "Klaviyo says its AI marketing agent drove $50m in revenue over Black Friday week",
+     "s": "Business Wire · 1 Dec"
     },
     {
-     "h": "Dreamteam raises $53m for an AI-native CRM with named agents for reps",
-     "s": "Agent Unfolded · 21 Nov"
+     "h": "Adobe finds AI-referred shoppers earn 103% more revenue per visit",
+     "s": "Adobe Newsroom · 1 Dec"
     }
    ],
    "tactics": [
@@ -451,14 +457,6 @@
   "london": {
    "title": "London this week",
    "items": [
-    {
-     "tag": "Tech",
-     "ph": "event",
-     "mark": "AGENTIC",
-     "h": "One-day conference on agentic AI at the O2",
-     "s": "InterContinental London, The O2 · registration and breakfast from 08:00",
-     "m": "Tue 1 Dec"
-    },
     {
      "tag": "Tech",
      "ph": "event",
@@ -552,25 +550,25 @@
     {
      "tag": "Market",
      "ph": "event",
-     "mark": "COAL",
-     "h": "Illustrators' Festive Fair at Coal Drops Yard",
-     "s": "Stable Street, N1C · 11:00 to 17:00",
+     "mark": "CANOPY",
+     "h": "Christmas Under the Canopy at Granary Square",
+     "s": "Granary Square, King's Cross, N1C · 11:00 to 18:00 · runs to 6 Dec",
      "m": "Sat 5 Dec · King's Cross"
     },
     {
      "tag": "Coffee",
      "ph": "coffee",
-     "mark": "CROL",
-     "h": "Crol & Co in Hatcher's Yard, a small independent cafe near London Bridge",
-     "s": "9 Tanner Street, SE1 · check opening hours before you go",
+     "mark": "WATCHH",
+     "h": "Watchhouse roastery cafe by Maltby Street, a short walk from Tower Bridge",
+     "s": "36 Maltby St, SE1 3PA · Sat and Sun 08:00 to 18:00",
      "m": "Weekend · south London pick"
     },
     {
      "tag": "Coffee",
      "ph": "coffee",
-     "mark": "NOLA",
-     "h": "Single-origin Colombian coffee and iced flat whites in Peckham",
-     "s": "Listed in Time Out's London coffee guide · check opening hours",
+     "mark": "SPIKE",
+     "h": "Old Spike Roastery in Peckham",
+     "s": "54 Peckham Rye, SE15 4JR · check opening hours before you go",
      "m": "Weekend · south London pick"
     },
     {
