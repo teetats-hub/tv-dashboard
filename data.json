@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T06:15:00Z",
+ "asOf": "2026-12-05T06:15:00Z",
  "weather": [
   {
    "city": "London",
@@ -30,11 +30,21 @@
   }
  ],
  "standard": {
-  "date": "Thu 3 Dec",
-  "title": "Done beats perfect",
-  "quote": "“Done and shipped beats perfect and in your head.”"
+  "date": "Fri 4 Dec",
+  "title": "Ask big, then finish",
+  "quote": "“One bold ask in the room, followed up by tonight.”"
  },
  "news": [
+  {
+   "k": "sa",
+   "h": "Uber's South African EV partner Valternative raises $42.3m with Standard Bank",
+   "s": "Launch Base Africa · 3 Dec"
+  },
+  {
+   "k": "sa",
+   "h": "Remgro takes an undisclosed stake in Cape Town payments startup Stitch",
+   "s": "Launch Base Africa · 3 Dec"
+  },
   {
    "k": "zim",
    "h": "Cabinet sets up a committee to probe why mobile data costs so much",
@@ -69,16 +79,6 @@
    "k": "zim",
    "h": "Reserve Bank cuts its policy rate to 25% as inflation holds at 4.25%",
    "s": "NewZimbabwe · 29 Nov"
-  },
-  {
-   "k": "zim",
-   "h": "RBZ pushes its new foreign exchange system launch back to Q1 2027",
-   "s": "NewZimbabwe · 28 Nov"
-  },
-  {
-   "k": "air",
-   "h": "Zimbabwe plans a $1.3bn cargo hub at Harare airport, building from early 2027",
-   "s": "NewZimbabwe · 27 Nov"
   },
   {
    "k": "world",
@@ -210,7 +210,7 @@
    "opp": "at Tottenham",
    "when": "2026-12-06T16:30:00Z"
   },
-  "after": "Fixture to be confirmed"
+  "after": "Real Madrid away, Champions League, Wed 9 Dec"
  },
  "lakers": {
   "pos": "Tied at the top in the West",
@@ -339,6 +339,22 @@
    "title": "Funding this week",
    "items": [
     {
+     "tag": "South Africa",
+     "ph": "fund",
+     "mark": "VALTERN",
+     "h": "Valternative, Uber's South African EV partner, raises $42.3m",
+     "s": "Standard Bank backs its fleet-first model",
+     "m": "Launch Base Africa · 3 Dec"
+    },
+    {
+     "tag": "South Africa",
+     "ph": "fund",
+     "mark": "STITCH",
+     "h": "Remgro backs Cape Town payments startup Stitch",
+     "s": "Undisclosed stake in a rare domestic fintech bet",
+     "m": "Launch Base Africa · 3 Dec"
+    },
+    {
      "tag": "Algeria",
      "ph": "fund",
      "mark": "TALENT",
@@ -365,29 +381,13 @@
      "m": "Disrupt Africa · 1 Dec"
     },
     {
-     "tag": "South Africa",
+     "tag": "Egypt",
      "ph": "fund",
-     "mark": "HYPER",
-     "h": "South Africa's Hyperion raises $1.5m seed for enterprise AI",
-     "s": "Built for African businesses; the lead investor was not disclosed",
-     "m": "Tech In Africa · 30 Nov"
-    },
-    {
-     "tag": "Ethiopia",
-     "ph": "fund",
-     "mark": "DODAI",
-     "img": "https://www.techinafrica.com/wp-content/uploads/2026/11/image-125.png",
-     "h": "Dodai stretches its Series A to $16m with Tokyo Gas backing",
-     "s": "$3m extension funds more battery-swap stations in Addis Ababa",
-     "m": "Tech In Africa · 27 Nov"
-    },
-    {
-     "tag": "Nigeria",
-     "ph": "fund",
-     "mark": "AEON",
-     "h": "Nigerian cyber startup Aeon doubles its pre-seed to $2m",
-     "s": "$1m extension from Launch Africa Ventures and Octerra Capital",
-     "m": "Disrupt Africa · 26 Nov"
+     "mark": "TRELLA",
+     "img": "https://launchbaseafrica.com/wp-content/uploads/2026/11/image-22.png",
+     "h": "Maersk-backed freight startup Trella raises $22m pre-Series C",
+     "s": "Co-led by Beltone Venture Capital and Verod-Kepple; RAED and Maersk join",
+     "m": "Launch Base Africa · 30 Nov"
     }
    ]
   },
