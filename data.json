@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T06:15:00Z",
+ "asOf": "2026-12-06T06:15:00Z",
  "weather": [
   {
    "city": "London",
@@ -30,9 +30,9 @@
   }
  ],
  "standard": {
-  "date": "Fri 4 Dec",
-  "title": "Ask big, then finish",
-  "quote": "“One bold ask in the room, followed up by tonight.”"
+  "date": "Sat 5 Dec",
+  "title": "Hopeful, then finish",
+  "quote": "“Stay humble when you win and hopeful when you lose.”"
  },
  "news": [
   {
@@ -249,14 +249,6 @@
   }
  ],
  "fixtures": [
-  {
-   "label": "Harlequins",
-   "a": "Harlequins",
-   "b": "Leicester Tigers",
-   "start": "2026-12-05T15:05:00Z",
-   "mins": 100,
-   "comp": "Gallagher Prem"
-  },
   {
    "label": "Arsenal",
    "a": "Tottenham",
