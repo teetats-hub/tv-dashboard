@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06T06:15:00Z",
+ "asOf": "2026-12-07T06:20:00Z",
  "weather": [
   {
    "city": "London",
@@ -30,63 +30,67 @@
   }
  ],
  "standard": {
-  "date": "Sat 5 Dec",
-  "title": "Hopeful, then finish",
-  "quote": "“Stay humble when you win and hopeful when you lose.”"
+  "date": "Sun 6 Dec",
+  "title": "Small promises, kept",
+  "quote": "“He who is faithful in a very little is faithful also in much.”"
  },
  "news": [
   {
-   "k": "sa",
-   "h": "Uber's South African EV partner Valternative raises $42.3m with Standard Bank",
-   "s": "Launch Base Africa · 3 Dec"
-  },
-  {
-   "k": "sa",
-   "h": "Remgro takes an undisclosed stake in Cape Town payments startup Stitch",
-   "s": "Launch Base Africa · 3 Dec"
+   "k": "zim",
+   "h": "Kavango completes its purchase of Zimbabwe's Nara gold project",
+   "s": "NewZimbabwe · 6 Dec"
   },
   {
    "k": "zim",
-   "h": "Cabinet sets up a committee to probe why mobile data costs so much",
-   "s": "Zimbabwe Situation · 2 Dec"
-  },
-  {
-   "k": "zim",
-   "h": "Mutapa fund takes 63% of Sable Chemicals as Masawara is diluted",
-   "s": "Herald · 2 Dec"
+   "h": "Zimbabwean investors secure $1.24m of Dangote refinery shares via Botswana",
+   "s": "NewZimbabwe · 5 Dec"
   },
   {
    "k": "sa",
-   "h": "LoftyInc Capital closes its Alpha Fund above $60m with FMO as anchor",
-   "s": "Disrupt Africa · 1 Dec"
+   "h": "Valternative raises R737m, about $42m, to put 6,000 electric vehicles on SA roads",
+   "s": "Techpoint Africa · 4 Dec"
+  },
+  {
+   "k": "world",
+   "h": "Brent falls 2.6% to $90.51 as US supply outweighs Hormuz disruption",
+   "s": "The National · 4 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Miners see 2027 revenue up 7.4% to $14.6bn but warn of a lithium stockpile",
+   "s": "Ecofin Agency · 3 Dec"
   },
   {
    "k": "air",
-   "h": "Air Zimbabwe adds a fourth weekly Harare to London flight for the festive rush",
-   "s": "NewZimbabwe · 1 Dec"
+   "h": "Nearly 4 million passengers expected at South African airports this festive season",
+   "s": "Cape Town ETC · 3 Dec"
   },
   {
    "k": "zim",
-   "h": "Ncube seeks a $2.5bn European bridge loan to clear Zimbabwe's debt arrears",
-   "s": "NewZimbabwe · 30 Nov"
+   "h": "Zimbabwe swings to a $196.5m trade deficit in October",
+   "s": "The Zimbabwe Mail · 2 Dec"
+  },
+  {
+   "k": "air",
+   "h": "Air Zimbabwe's fourth weekly Harare to London flight to go ahead as scheduled",
+   "s": "NewZimbabwe · 1 Dec"
   },
   {
    "k": "sa",
-   "h": "Egypt's Trella raises $22m pre-Series C to grow its freight network",
-   "s": "Disrupt Africa · 30 Nov"
+   "h": "Nigeria's Chowdeck raises $21m Series B to expand across Africa",
+   "s": "TechCabal · 1 Dec"
   },
   {
    "k": "zim",
    "h": "Reserve Bank cuts its policy rate to 25% as inflation holds at 4.25%",
    "s": "NewZimbabwe · 29 Nov"
-  },
-  {
-   "k": "world",
-   "h": "UK inflation rises to 3.6% and the BoE expects a peak near 5% next spring",
-   "s": "ITV News · 18 Nov"
   }
  ],
  "radar": [
+  {
+   "h": "Mnangagwa honours Mabika and Chunga with car gifts for their sporting service",
+   "s": "NewZimbabwe · 4 Dec"
+  },
   {
    "h": "Zimbabwe striker Ngwenya courted by European and MLS clubs ahead of January",
    "s": "NewZimbabwe · 3 Dec"
@@ -100,34 +104,30 @@
    "s": "Billionaires.Africa · 30 Nov"
   },
   {
+   "h": "Hardrock stun Bosso 4-0 to win the Chibuku Super Cup",
+   "s": "NewZimbabwe · 29 Nov"
+  },
+  {
    "h": "Mosi-Oa-Tunya Cricket Ground hosts its first match ahead of the 2027 World Cup",
    "s": "NewZimbabwe · 27 Nov"
   },
   {
    "h": "Total Football Academy launches the Bridge Cup to link young players with pro clubs",
    "s": "NewZimbabwe · 24 Nov"
-  },
-  {
-   "h": "Kwekwe's Hardrock win a first league title for the city, beating FC Platinum 1-0",
-   "s": "AllAfrica · 23 Nov"
-  },
-  {
-   "h": "Diaspora remittances set to pass US$3.2bn by year-end",
-   "s": "NewZimbabwe · 19 Nov"
   }
  ],
  "markets": {
-  "date": "24 Nov close",
+  "date": "4 Dec close",
   "rows": [
    {
     "n": "FTSE 100",
-    "v": "10,467.07",
-    "c": -0.13
+    "v": "10,976.26",
+    "c": 0.46
    },
    {
     "n": "S&P 500",
-    "v": "7,201.09",
-    "c": -0.5
+    "v": "7,297.07",
+    "c": -1.47
    },
    {
     "n": "JSE All Share (18 Nov)",
@@ -135,14 +135,14 @@
     "c": -3.66
    },
    {
-    "n": "Gold $/oz",
+    "n": "Gold $/oz (24 Nov)",
     "v": "3,567",
     "c": -2.8
    },
    {
     "n": "Brent $/bbl",
-    "v": "89.75",
-    "c": 1.0
+    "v": "90.51",
+    "c": -2.6
    }
   ]
  },
@@ -250,22 +250,6 @@
  ],
  "fixtures": [
   {
-   "label": "Arsenal",
-   "a": "Tottenham",
-   "b": "Arsenal",
-   "start": "2026-12-06T16:30:00Z",
-   "mins": 115,
-   "comp": "Premier League"
-  },
-  {
-   "label": "Lakers",
-   "a": "Thunder",
-   "b": "Lakers",
-   "start": "2026-12-07T00:00:00Z",
-   "mins": 150,
-   "comp": "NBA"
-  },
-  {
    "label": "Harlequins",
    "a": "Ospreys",
    "b": "Harlequins",
@@ -278,6 +262,14 @@
    "a": "Bristol Bears",
    "b": "Harlequins",
    "start": "2026-12-20T15:00:00Z",
+   "mins": 100,
+   "comp": "Gallagher Prem"
+  },
+  {
+   "label": "Harlequins",
+   "a": "Harlequins",
+   "b": "Northampton",
+   "start": "2026-12-28T17:00:00Z",
    "mins": 100,
    "comp": "Gallagher Prem"
   }
