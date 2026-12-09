@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T06:10:00Z",
+ "asOf": "2026-12-09T06:19:00Z",
  "weather": [
   {
    "city": "London",
@@ -30,20 +30,30 @@
   }
  ],
  "standard": {
-  "date": "Mon 7 Dec",
-  "title": "Finished things count",
-  "quote": "“Ideas are cheap. Finished things count.”"
+  "date": "Tue 8 Dec",
+  "title": "Late is not never",
+  "quote": "“Late is not never.”"
  },
  "news": [
   {
    "k": "zim",
-   "h": "Kavango completes its purchase of Zimbabwe's Nara gold project",
-   "s": "NewZimbabwe · 6 Dec"
+   "h": "Anti-graft body recovers $728,000 of suspected smuggled chrome at Beitbridge",
+   "s": "New Zimbabwe · 9 Dec"
+  },
+  {
+   "k": "world",
+   "h": "Brent slips below $92 as US jobs fall and stocks build",
+   "s": "Nation Thailand · 5 Dec"
   },
   {
    "k": "zim",
-   "h": "Zimbabwean investors secure $1.24m of Dangote refinery shares via Botswana",
-   "s": "NewZimbabwe · 5 Dec"
+   "h": "RBZ says forex controls are over as the official ZiG rate holds steady",
+   "s": "New Zimbabwe · 4 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Great Dyke Investments restarts relocation study for Darwendale platinum mine",
+   "s": "New Zimbabwe · 4 Dec"
   },
   {
    "k": "sa",
@@ -51,9 +61,9 @@
    "s": "Techpoint Africa · 4 Dec"
   },
   {
-   "k": "world",
-   "h": "Brent falls 2.6% to $90.51 as US supply outweighs Hormuz disruption",
-   "s": "The National · 4 Dec"
+   "k": "sa",
+   "h": "LoftyInc Capital closes $60m fund for African seed to Series A startups",
+   "s": "Daba Finance · 3 Dec"
   },
   {
    "k": "zim",
@@ -71,19 +81,9 @@
    "s": "The Zimbabwe Mail · 2 Dec"
   },
   {
-   "k": "air",
-   "h": "Air Zimbabwe's fourth weekly Harare to London flight to go ahead as scheduled",
-   "s": "NewZimbabwe · 1 Dec"
-  },
-  {
    "k": "sa",
    "h": "Nigeria's Chowdeck raises $21m Series B to expand across Africa",
    "s": "TechCabal · 1 Dec"
-  },
-  {
-   "k": "zim",
-   "h": "Reserve Bank cuts its policy rate to 25% as inflation holds at 4.25%",
-   "s": "NewZimbabwe · 29 Nov"
   }
  ],
  "radar": [
@@ -196,29 +196,29 @@
  ],
  "arsenal": {
   "pos": "1st",
-  "pts": 30,
-  "rec": "9 won, 3 draws, 1 lost",
+  "pts": 31,
+  "rec": "9 won, 4 draws, 1 lost",
   "form": [
    "W",
-   "W",
+   "D",
    "D",
    "D",
    "D"
   ],
-  "last": "Draw 1–1 at Brentford",
+  "last": "Draw 1–1 at Tottenham",
   "next": {
-   "opp": "at Tottenham",
-   "when": "2026-12-06T16:30:00Z"
+   "opp": "Real Madrid at home, Champions League",
+   "when": "2026-12-09T20:00:00Z"
   },
-  "after": "Real Madrid at home, Champions League, Wed 9 Dec"
+  "after": "Bournemouth at home, Sun 13 Dec"
  },
  "lakers": {
   "pos": "Tied at the top in the West",
-  "rec": "17–5",
-  "last": "Lakers 129–123 at Pelicans",
+  "rec": "18–5",
+  "last": "Lakers 117–113 at Thunder",
   "next": {
-   "opp": "at Oklahoma City Thunder",
-   "when": "2026-12-07T00:00:00Z"
+   "opp": "Utah Jazz at home",
+   "when": "2026-12-11T03:00:00Z"
   },
   "after": "Fixture to be confirmed"
  },
@@ -258,6 +258,14 @@
    "comp": "Champions League"
   },
   {
+   "label": "Lakers",
+   "a": "Lakers",
+   "b": "Utah Jazz",
+   "start": "2026-12-11T03:00:00Z",
+   "mins": 150,
+   "comp": "NBA"
+  },
+  {
    "label": "Harlequins",
    "a": "Ospreys",
    "b": "Harlequins",
@@ -286,44 +294,44 @@
   {
    "pos": 1,
    "t": "Arsenal",
-   "p": 13,
+   "p": 14,
    "gd": 10,
-   "pts": 30
+   "pts": 31
   },
   {
    "pos": 2,
    "t": "Man City",
-   "p": 13,
+   "p": 14,
    "gd": 10,
-   "pts": 26
+   "pts": 27
   },
   {
    "pos": 3,
    "t": "Liverpool",
-   "p": 13,
-   "gd": 9,
+   "p": 14,
+   "gd": 6,
    "pts": 25
   },
   {
    "pos": 4,
    "t": "Brighton",
-   "p": 13,
+   "p": 14,
    "gd": 16,
-   "pts": 23
+   "pts": 24
   },
   {
    "pos": 5,
-   "t": "Bournemouth",
-   "p": 13,
-   "gd": 5,
-   "pts": 22
+   "t": "Leeds",
+   "p": 14,
+   "gd": 7,
+   "pts": 23
   },
   {
    "pos": 6,
    "t": "Brentford",
-   "p": 13,
+   "p": 14,
    "gd": 13,
-   "pts": 21
+   "pts": 22
   }
  ],
  "feature": {
@@ -331,37 +339,37 @@
    "title": "Funding this week",
    "items": [
     {
-     "tag": "South Africa",
+     "tag": "Nigeria",
      "ph": "fund",
-     "mark": "VALTERN",
-     "h": "Valternative, Uber's South African EV partner, raises $42.3m",
-     "s": "Standard Bank backs its fleet-first model",
-     "m": "Launch Base Africa · 3 Dec"
-    },
-    {
-     "tag": "South Africa",
-     "ph": "fund",
-     "mark": "STITCH",
-     "h": "Remgro backs Cape Town payments startup Stitch",
-     "s": "Undisclosed stake in a rare domestic fintech bet",
-     "m": "Launch Base Africa · 3 Dec"
-    },
-    {
-     "tag": "Algeria",
-     "ph": "fund",
-     "mark": "TALENT",
-     "img": "https://entarabi.com/wp-content/uploads/2026/12/Team.png",
-     "h": "Algerian HR software firm Talenteo closes a six-figure seed top-up",
-     "s": "Takes total funding past $1m; Madica, FrontEnd Ventures and 216 Capital back it",
-     "m": "Entarabi · 2 Dec"
+     "mark": "SHEKEL",
+     "h": "Shekel Mobility secures $40m to finance car dealers",
+     "s": "Debt facility led by SixPoint Capital Management with Absa Bank Kenya taking part",
+     "m": "Startup List Africa · 7 Dec"
     },
     {
      "tag": "Nigeria",
      "ph": "fund",
      "mark": "CHOW",
-     "h": "Chowdeck lands $21m Series B to push delivery across Africa",
-     "s": "Co-led by Novastar Ventures and Norrsken22; TLcom and Endeavor Catalyst join",
-     "m": "TechCabal · 1 Dec"
+     "img": "https://arabfounders.net/wp-content/uploads/2026/12/Chowdeck.webp",
+     "h": "Chowdeck raises $21m Series B to expand across Africa",
+     "s": "Co-led by Novastar Ventures and Norrsken22 with TLcom Capital and others joining",
+     "m": "Arab Founders · 4 Dec"
+    },
+    {
+     "tag": "South Africa",
+     "ph": "fund",
+     "mark": "VALTERN",
+     "h": "Uber's SA electric vehicle partner Valternative lands $42m",
+     "s": "R737m equity and growth capital facility led by Standard Bank Group and Convergence Partners",
+     "m": "Startup List Africa · 3 Dec"
+    },
+    {
+     "tag": "South Africa",
+     "ph": "fund",
+     "mark": "STITCH",
+     "h": "Remgro's Invenfin backs payments firm Stitch",
+     "s": "Undisclosed strategic investment; Stitch says it has raised over $125m in total",
+     "m": "Startup List Africa · 3 Dec"
     },
     {
      "tag": "Pan-Africa",
@@ -373,13 +381,12 @@
      "m": "Disrupt Africa · 1 Dec"
     },
     {
-     "tag": "Egypt",
+     "tag": "Zimbabwe",
      "ph": "fund",
-     "mark": "TRELLA",
-     "img": "https://launchbaseafrica.com/wp-content/uploads/2026/11/image-22.png",
-     "h": "Maersk-backed freight startup Trella raises $22m pre-Series C",
-     "s": "Co-led by Beltone Venture Capital and Verod-Kepple; RAED and Maersk join",
-     "m": "Launch Base Africa · 30 Nov"
+     "mark": "PROCODE",
+     "h": "Procode Platforms raises $30k to tokenise VFEX assets",
+     "s": "Pre-seed from an unnamed Zimbabwean bank chief executive, who joins as chief adviser",
+     "m": "Dealroom · 2 Dec"
     }
    ]
   },
@@ -418,16 +425,16 @@
    "title": "AI and go-to-market",
    "stories": [
     {
-     "h": "Salesforce and OpenAI launch ChatGPTforce to put CRM updates inside ChatGPT",
+     "h": "Salesforce and OpenAI launch ChatGPTforce for sales teams",
      "s": "Salesforce · 2 Dec"
     },
     {
-     "h": "Klaviyo says its AI marketing agent drove $50m in revenue over Black Friday week",
-     "s": "Business Wire · 1 Dec"
+     "h": "Salesforce says AI influenced $77.5bn of record Cyber Week sales",
+     "s": "Salesforce · 3 Dec"
     },
     {
-     "h": "Adobe finds AI-referred shoppers earn 103% more revenue per visit",
-     "s": "Adobe Newsroom · 1 Dec"
+     "h": "EY survey finds 99% of firms hit an AI agent issue in a year",
+     "s": "EY · 3 Dec"
     }
    ],
    "tactics": [
@@ -450,20 +457,20 @@
    "title": "London this week",
    "items": [
     {
-     "tag": "Tech",
-     "ph": "event",
-     "mark": "AIJAM",
-     "h": "Six builders demo their AI projects to a room of peers",
-     "s": "Free show-and-tell hosted by The AI Floor · Encode Hub",
-     "m": "Thu 3 Dec"
-    },
-    {
      "tag": "Afrobeats",
      "ph": "afro",
      "mark": "CORNER",
-     "h": "Afrobeats meets amapiano in Shoreditch, free before midnight",
-     "s": "The Cornershop · 123 Shoreditch High Street · £11 general after midnight",
-     "m": "Fri 4 Dec · 22:00"
+     "h": "Afrobeats meets amapiano at The Cornershop in Shoreditch",
+     "s": "123 Shoreditch High St · free before midnight (limited) then £11 general",
+     "m": "Fri 11 Dec · 22:00 to 04:00"
+    },
+    {
+     "tag": "Tech",
+     "ph": "event",
+     "mark": "MINDST",
+     "h": "Mindstone London December AI meetup",
+     "s": "Inspire St James · check the listing for start time and price",
+     "m": "Tue 15 Dec"
     }
    ]
   },
@@ -471,44 +478,45 @@
    "title": "Watches and fragrance",
    "items": [
     {
+     "tag": "Auction",
+     "ph": "auction",
+     "mark": "SOTHEBY",
+     "h": "Sotheby's New York watches total $33.5m with 191 of 201 lots sold",
+     "s": "A never-auctioned platinum Patek 5374 made $3.23m",
+     "m": "Watch Collecting Lifestyle · 7 Dec"
+    },
+    {
+     "tag": "Auction",
+     "ph": "auction",
+     "mark": "CHRISTI",
+     "img": "https://www.hautetime.com/wp-content/uploads/2026/12/07094336/christies-important-watches-new-york-results-lead.webp",
+     "h": "Christie's New York watch sale makes $29.4m with all 127 lots sold",
+     "s": "Patek Philippe Dual Time ref. 3452/1 led at $5.18m",
+     "m": "Haute Time · 4 Dec"
+    },
+    {
+     "tag": "Fragrance",
+     "ph": "fragrance",
+     "mark": "BURBERR",
+     "h": "Burberry Her Wisteria joins the December fragrance releases",
+     "s": "Eau de parfum with blackberry, wisteria and cotton musk",
+     "m": "Perfume Published · 7 Dec"
+    },
+    {
+     "tag": "Fragrance",
+     "ph": "fragrance",
+     "mark": "LEDDA",
+     "h": "Ledda 10 Maison Délice unveiled",
+     "s": "Eau de parfum with white honey, dates and fleur de sel",
+     "m": "Perfume Published · 7 Dec"
+    },
+    {
      "tag": "Fragrance",
      "ph": "fragrance",
      "mark": "NESRINE",
      "h": "Maison Nesrine bottles an evening on the Bosphorus",
      "s": "IST 20:18 Eau de Parfum, $220 for 50ml, bergamot and sea salt over plum and oud",
      "m": "NewBeauty · 30 Nov"
-    },
-    {
-     "tag": "Fragrance",
-     "ph": "fragrance",
-     "mark": "OUTSIDE",
-     "h": "Hourglass founder launches a debut perfume in a crystal sphere",
-     "s": "Outside In Light Language, $260 for 50ml, aldehydes and mandarin over white musk",
-     "m": "NewBeauty · 30 Nov"
-    },
-    {
-     "tag": "Auction",
-     "ph": "auction",
-     "mark": "SOTHEBY",
-     "h": "Sotheby's Geneva has its strongest live watch sale in over a decade",
-     "s": "CHF 26.3m in total; a Patek Sky Moon Tourbillon 5002 made CHF 2.3m",
-     "m": "WatchPro · 19 Nov"
-    },
-    {
-     "tag": "Auction",
-     "ph": "auction",
-     "mark": "CHRISTI",
-     "h": "Christie's posts its biggest single watch sale at CHF 47.8m",
-     "s": "Led by an F.P. Journe pink gold Vagabondage trilogy at CHF 6.71m",
-     "m": "WatchPro · 10 Nov"
-    },
-    {
-     "tag": "Auction",
-     "ph": "auction",
-     "mark": "CARTIER",
-     "h": "Cartier Portico Mystery Clock sets a new Cartier auction record",
-     "s": "CHF 4.8m at Phillips Geneva; a 1945 Patek 1436 chronograph made CHF 6.27m",
-     "m": "WatchPro · 10 Nov"
     },
     {
      "tag": "Auction",
@@ -524,52 +532,52 @@
    "title": "Weekend plans",
    "items": [
     {
-     "tag": "Art",
-     "ph": "event",
-     "mark": "DEPT",
-     "h": "Winter Open Studios at Cockpit Deptford",
-     "s": "18 to 22 Creekside, SE8 · 12:00 to 18:00 both days",
-     "m": "Sat 5 and Sun 6 Dec · Deptford"
-    },
-    {
-     "tag": "Market",
-     "ph": "event",
-     "mark": "NETIL",
-     "h": "Netil Christmas Market under the roof in London Fields",
-     "s": "1 Westgate Street, E8 · 11:00 to 17:00",
-     "m": "Sat 5 Dec · Hackney"
-    },
-    {
-     "tag": "Market",
-     "ph": "event",
-     "mark": "CANOPY",
-     "h": "Christmas Under the Canopy at Granary Square",
-     "s": "Granary Square, King's Cross, N1C · 11:00 to 18:00 · runs to 6 Dec",
-     "m": "Sat 5 Dec · King's Cross"
-    },
-    {
      "tag": "Coffee",
      "ph": "coffee",
      "mark": "WATCHH",
-     "h": "Watchhouse roastery cafe by Maltby Street, a short walk from Tower Bridge",
-     "s": "36 Maltby St, SE1 3PA · Sat and Sun 08:00 to 18:00",
-     "m": "Weekend · south London pick"
+     "h": "WatchHouse on Bermondsey Street",
+     "s": "199 Bermondsey St, SE1 3UW · Sat and Sun 08:00 to 18:00",
+     "m": "Sat 12 and Sun 13 Dec · near the City"
     },
     {
      "tag": "Coffee",
      "ph": "coffee",
-     "mark": "SPIKE",
-     "h": "Old Spike Roastery in Peckham",
-     "s": "54 Peckham Rye, SE15 4JR · check opening hours before you go",
-     "m": "Weekend · south London pick"
+     "mark": "SHAD",
+     "h": "WatchHouse Tower Bridge at Shad Thames",
+     "s": "37 Shad Thames, SE1 2NJ · Sat and Sun 07:30 to 18:00",
+     "m": "Sat 12 and Sun 13 Dec · south London"
     },
     {
      "tag": "Coffee",
      "ph": "coffee",
-     "mark": "MONMTH",
-     "h": "Filter coffee at Monmouth, Borough Market",
-     "s": "Borough Market, SE1 · check weekend hours before you go",
-     "m": "Weekend · near the City"
+     "mark": "LOCKE",
+     "h": "Locke Coffee Club in Bermondsey",
+     "s": "157 Tower Bridge Rd, SE1 3LW · open daily 07:00 to 17:00",
+     "m": "Sat 12 and Sun 13 Dec · south London"
+    },
+    {
+     "tag": "Free",
+     "ph": "event",
+     "mark": "VAEAST",
+     "h": "Poster for Peace at V&A East Storehouse",
+     "s": "Parkes St, Queen Elizabeth Olympic Park, E20 3AX · free",
+     "m": "Sat 12 Dec · 15:00 to 18:00"
+    },
+    {
+     "tag": "Show",
+     "ph": "event",
+     "mark": "CIRQUE",
+     "h": "Cirque Alice opens at the Royal Festival Hall",
+     "s": "Southbank Centre · about 2 hours, from £31 plus booking fee · runs to 3 Jan",
+     "m": "From Sat 12 Dec"
+    },
+    {
+     "tag": "Market",
+     "ph": "event",
+     "mark": "ADAMS",
+     "h": "Adams Antiques Fair at the Royal Horticultural Halls",
+     "s": "Lindley Hall, Elverton St, SW1P 2PB · check the fair page for hours and entry",
+     "m": "Sun 13 Dec · Westminster"
     }
    ]
   }
