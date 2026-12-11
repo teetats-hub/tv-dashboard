@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10T06:15:00Z",
+ "asOf": "2026-12-11T06:16:00Z",
  "weather": [
   {
    "city": "London",
@@ -188,10 +188,10 @@
   },
   {
    "b": "US Fed",
-   "d": "Held on 28 Oct",
-   "v": "3.75–4.00%",
-   "next": "2026-12-09T19:00:00Z",
-   "nextLabel": "9 Dec"
+   "d": "Up 0.25 on 9 Dec",
+   "v": "4.00–4.25%",
+   "next": "2027-01-27T19:00:00Z",
+   "nextLabel": "27 Jan"
   }
  ],
  "arsenal": {
@@ -249,22 +249,6 @@
   }
  ],
  "fixtures": [
-  {
-   "label": "Arsenal",
-   "a": "Arsenal",
-   "b": "Real Madrid",
-   "start": "2026-12-09T20:00:00Z",
-   "mins": 115,
-   "comp": "Champions League"
-  },
-  {
-   "label": "Lakers",
-   "a": "Lakers",
-   "b": "Utah Jazz",
-   "start": "2026-12-11T03:00:00Z",
-   "mins": 150,
-   "comp": "NBA"
-  },
   {
    "label": "Harlequins",
    "a": "Ospreys",
