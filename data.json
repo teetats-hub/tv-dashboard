@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T06:16:00Z",
+ "asOf": "2026-12-12T06:18:00Z",
  "weather": [
   {
    "city": "London",
@@ -36,68 +36,80 @@
  },
  "news": [
   {
-   "k": "zim",
-   "h": "Anti-graft body recovers $728,000 of suspected smuggled chrome at Beitbridge",
-   "s": "New Zimbabwe · 9 Dec"
+   "k": "world",
+   "h": "UK economy flatlines in October with no growth recorded",
+   "s": "ITV News · 11 Dec"
   },
   {
    "k": "world",
-   "h": "Brent slips below $92 as US jobs fall and stocks build",
-   "s": "Nation Thailand · 5 Dec"
-  },
-  {
-   "k": "zim",
-   "h": "RBZ says forex controls are over as the official ZiG rate holds steady",
-   "s": "New Zimbabwe · 4 Dec"
-  },
-  {
-   "k": "zim",
-   "h": "Great Dyke Investments restarts relocation study for Darwendale platinum mine",
-   "s": "New Zimbabwe · 4 Dec"
-  },
-  {
-   "k": "sa",
-   "h": "Valternative raises R737m, about $42m, to put 6,000 electric vehicles on SA roads",
-   "s": "Techpoint Africa · 4 Dec"
-  },
-  {
-   "k": "sa",
-   "h": "LoftyInc Capital closes $60m fund for African seed to Series A startups",
-   "s": "Daba Finance · 3 Dec"
-  },
-  {
-   "k": "zim",
-   "h": "Miners see 2027 revenue up 7.4% to $14.6bn but warn of a lithium stockpile",
-   "s": "Ecofin Agency · 3 Dec"
+   "h": "Brent ends the week at $84.77 as Iran peace hopes hit oil",
+   "s": "EnergyNow · 11 Dec"
   },
   {
    "k": "air",
-   "h": "Nearly 4 million passengers expected at South African airports this festive season",
-   "s": "Cape Town ETC · 3 Dec"
+   "h": "Airlink and SAA Technical tackle engine and spare parts shortages",
+   "s": "BusinessDay · 11 Dec"
   },
   {
    "k": "zim",
-   "h": "Zimbabwe swings to a $196.5m trade deficit in October",
-   "s": "The Zimbabwe Mail · 2 Dec"
+   "h": "Zimbabwe to stop lithium concentrate exports from 1 January 2027",
+   "s": "The Herald · 10 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Ncube pitches Zimbabwe's stability and reforms at the US-Africa summit",
+   "s": "NewZimbabwe · 10 Dec"
   },
   {
    "k": "sa",
-   "h": "Nigeria's Chowdeck raises $21m Series B to expand across Africa",
-   "s": "TechCabal · 1 Dec"
+   "h": "SA electric vehicle startup Valternative raises about $44m",
+   "s": "Disrupt Africa · 10 Dec"
+  },
+  {
+   "k": "sa",
+   "h": "African startups raise $3.28bn in 11 months",
+   "s": "TechCabal · 10 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Mutsvangwa accuses Econet of an unorthodox route to dominance",
+   "s": "Pindula News · 9 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Mobile data use hits a record 191.7 petabytes as subscriptions fall",
+   "s": "Techzim · 8 Dec"
+  },
+  {
+   "k": "zim",
+   "h": "Wiremit becomes Zimbabwe's first registered crypto company",
+   "s": "Techzim · 8 Dec"
   }
  ],
  "radar": [
+  {
+   "h": "Katonha twins honoured at the Business Connect leaders awards",
+   "s": "The Herald · 11 Dec"
+  },
+  {
+   "h": "Zimbabwean designer wins the footwear award at African leather design awards",
+   "s": "The Herald · 9 Dec"
+  },
+  {
+   "h": "Zimbabwean creator explores cultural ties through Chinese cuisine",
+   "s": "NewZimbabwe · 6 Dec"
+  },
   {
    "h": "Mnangagwa honours Mabika and Chunga with car gifts for their sporting service",
    "s": "NewZimbabwe · 4 Dec"
   },
   {
-   "h": "Zimbabwe striker Ngwenya courted by European and MLS clubs ahead of January",
-   "s": "NewZimbabwe · 3 Dec"
+   "h": "Moot court team rewarded with $50,000 after winning in Romania",
+   "s": "The Herald · 4 Dec"
   },
   {
-   "h": "Okocha and Kluivert to headline the Hardrock FC awards and business dinner",
-   "s": "NewZimbabwe · 3 Dec"
+   "h": "Zaza Nation in the running at the 2026 Zimbabwe Diaspora Excellence Awards",
+   "s": "The Herald · 1 Dec"
   },
   {
    "h": "Econet takes the 2026 Superbrand of the Year title in Zimbabwe",
@@ -106,14 +118,6 @@
   {
    "h": "Hardrock stun Bosso 4-0 to win the Chibuku Super Cup",
    "s": "NewZimbabwe · 29 Nov"
-  },
-  {
-   "h": "Mosi-Oa-Tunya Cricket Ground hosts its first match ahead of the 2027 World Cup",
-   "s": "NewZimbabwe · 27 Nov"
-  },
-  {
-   "h": "Total Football Academy launches the Bridge Cup to link young players with pro clubs",
-   "s": "NewZimbabwe · 24 Nov"
   }
  ],
  "markets": {
@@ -199,18 +203,18 @@
   "pts": 31,
   "rec": "9 won, 4 draws, 1 lost",
   "form": [
-   "W",
    "D",
    "D",
    "D",
-   "D"
+   "D",
+   "L"
   ],
-  "last": "Draw 1–1 at Tottenham",
+  "last": "Lost 2–4 to Real Madrid in the Champions League",
   "next": {
-   "opp": "Real Madrid at home, Champions League",
-   "when": "2026-12-09T20:00:00Z"
+   "opp": "Bournemouth at home, Premier League",
+   "when": "2026-12-13T14:00:00Z"
   },
-  "after": "Bournemouth at home, Sun 13 Dec"
+  "after": "Man United at home, weekend of 19 Dec"
  },
  "lakers": {
   "pos": "Tied at the top in the West",
@@ -258,6 +262,14 @@
    "comp": "Challenge Cup"
   },
   {
+   "label": "Arsenal",
+   "a": "Arsenal",
+   "b": "Bournemouth",
+   "start": "2026-12-13T14:00:00Z",
+   "mins": 115,
+   "comp": "Premier League"
+  },
+  {
    "label": "Harlequins",
    "a": "Bristol Bears",
    "b": "Harlequins",
@@ -270,6 +282,14 @@
    "a": "Harlequins",
    "b": "Northampton",
    "start": "2026-12-28T17:00:00Z",
+   "mins": 100,
+   "comp": "Gallagher Prem"
+  },
+  {
+   "label": "Harlequins",
+   "a": "Newcastle Red Bulls",
+   "b": "Harlequins",
+   "start": "2027-01-02T17:30:00Z",
    "mins": 100,
    "comp": "Gallagher Prem"
   }
@@ -323,54 +343,57 @@
    "title": "Funding this week",
    "items": [
     {
+     "tag": "Kenya and Ghana",
+     "ph": "fund",
+     "mark": "GREENW",
+     "img": "https://media-techinafrica.fra1.digitaloceanspaces.com/techinafrica.com/wp-content/uploads/2026/12/generated-greenwheels-africa-raises-12-million-in-debt-to-double-e-motorcycle-fleet-0e3f7fc5.webp",
+     "h": "Greenwheels Africa raises $12m debt to double its e-motorcycle fleet",
+     "s": "Senior secured debt from the Africa Go Green Fund managed by Cygnum Capital",
+     "m": "Tech In Africa · 10 Dec"
+    },
+    {
+     "tag": "Kenya",
+     "ph": "fund",
+     "mark": "AGRAILS",
+     "img": "https://media-techinafrica.fra1.digitaloceanspaces.com/techinafrica.com/wp-content/uploads/2026/12/images-2.jpg",
+     "h": "Agrails raises $3.2m seed for embedded and climate insurance",
+     "s": "AXIAN Investment joins Catalyst Fund, Enza Capital, Novastar and Mercy Corps Ventures",
+     "m": "Tech In Africa · 9 Dec"
+    },
+    {
+     "tag": "Ghana and Uganda",
+     "ph": "fund",
+     "mark": "JUMO",
+     "img": "https://launchbaseafrica.com/wp-content/uploads/2026/12/image-6.png",
+     "h": "IFC backs fintech JUMO with up to $14m in Ghana and Uganda",
+     "s": "Up to $10m senior and mezzanine in Ghana plus up to $4m mezzanine in Uganda",
+     "m": "Launch Base Africa · 9 Dec"
+    },
+    {
      "tag": "Nigeria",
+     "ph": "fund",
+     "mark": "HEALTHF",
+     "img": "https://sg-imgs.dealroom.co/2a195200bc590561152d5fcef2be03cf.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+     "h": "HealthFriend lands an undisclosed pre-seed for its ₦100-a-week health app",
+     "s": "Cornerstone Venture Capital is the named investor",
+     "m": "Dealroom News · 7 Dec"
+    },
+    {
+     "tag": "Nigeria",
+     "ph": "fund",
+     "mark": "RENEWV",
+     "h": "Renewvia Energy secures $3m to power 16 Akwa Ibom communities with solar",
+     "s": "Local debt facility plus an Energise Africa bond with DARES results-based grants",
+     "m": "Tech In Africa · 7 Dec"
+    },
+    {
+     "tag": "Nigeria and Kenya",
      "ph": "fund",
      "mark": "SHEKEL",
-     "h": "Shekel Mobility secures $40m to finance car dealers",
-     "s": "Debt facility led by SixPoint Capital Management with Absa Bank Kenya taking part",
-     "m": "Startup List Africa · 7 Dec"
-    },
-    {
-     "tag": "Nigeria",
-     "ph": "fund",
-     "mark": "CHOW",
-     "img": "https://arabfounders.net/wp-content/uploads/2026/12/Chowdeck.webp",
-     "h": "Chowdeck raises $21m Series B to expand across Africa",
-     "s": "Co-led by Novastar Ventures and Norrsken22 with TLcom Capital and others joining",
-     "m": "Arab Founders · 4 Dec"
-    },
-    {
-     "tag": "South Africa",
-     "ph": "fund",
-     "mark": "VALTERN",
-     "h": "Uber's SA electric vehicle partner Valternative lands $42m",
-     "s": "R737m equity and growth capital facility led by Standard Bank Group and Convergence Partners",
-     "m": "Startup List Africa · 3 Dec"
-    },
-    {
-     "tag": "South Africa",
-     "ph": "fund",
-     "mark": "STITCH",
-     "h": "Remgro's Invenfin backs payments firm Stitch",
-     "s": "Undisclosed strategic investment; Stitch says it has raised over $125m in total",
-     "m": "Startup List Africa · 3 Dec"
-    },
-    {
-     "tag": "Pan-Africa",
-     "ph": "fund",
-     "mark": "LOFTY",
-     "img": "https://disruptafrica.com/wp-content/uploads/2026/12/LoftyInc_Capital_Team_Alpha_Fund_Final_Close_2026.jpg",
-     "h": "LoftyInc Capital closes its Alpha Fund above $60m",
-     "s": "FMO anchored the fund; IFC, Proparco and Bpifrance also back it",
-     "m": "Disrupt Africa · 1 Dec"
-    },
-    {
-     "tag": "Zimbabwe",
-     "ph": "fund",
-     "mark": "PROCODE",
-     "h": "Procode Platforms raises $30k to tokenise VFEX assets",
-     "s": "Pre-seed from an unnamed Zimbabwean bank chief executive, who joins as chief adviser",
-     "m": "Dealroom · 2 Dec"
+     "img": "https://sg-imgs.dealroom.co/5a082332ede2e6d5876a7cfd9f0ca67c.jpeg?cs=origin&w=1200&h=630&fit=crop&crop=faces%2Ccenter&q=85",
+     "h": "Shekel Mobility lands $40m in debt to finance African car dealers",
+     "s": "$20m forward-flow facility from SixPoint plus $20m from Absa Bank Kenya and others",
+     "m": "Dealroom News · 7 Dec"
     }
    ]
   },
@@ -378,30 +401,29 @@
    "title": "Zim founders",
    "items": [
     {
+     "tag": "Wiremit",
+     "ph": "zim",
+     "mark": "WIREMIT",
+     "img": "https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/12/wiremit.jpg",
+     "h": "Wiremit becomes Zimbabwe's first registered crypto company",
+     "s": "FIU registration is anti-money-laundering only; a SECZim licence is still pending",
+     "m": "Techzim · 8 Dec"
+    },
+    {
+     "tag": "FONA",
+     "ph": "zim",
+     "mark": "FONA",
+     "h": "Zimbabwean scholar launches FONA, a payments and calling app in African languages",
+     "s": "Founder Dr John Mambambo; airtime, bills and prepaid electricity for Zimbabwe and South Africa",
+     "m": "263Chat via allAfrica · 9 Dec"
+    },
+    {
      "tag": "Procode",
      "ph": "zim",
      "mark": "PROCODE",
      "h": "Zimbabwean fintech Procode raises $30,000 to tokenise VFEX securities",
      "s": "Pre-seed from a Zimbabwean bank CEO who joins the board; in the SEC regulatory sandbox",
      "m": "Tech In Africa · 2 Dec"
-    },
-    {
-     "tag": "Econet",
-     "ph": "zim",
-     "mark": "ECONET",
-     "img": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/11/IMG_8536.PNG",
-     "h": "Econet crowned overall Superbrand of the Year at Zimbabwe marketing awards",
-     "s": "Four recognitions at the Marketers Association of Zimbabwe awards on 27 Nov",
-     "m": "Billionaires.Africa · 30 Nov"
-    },
-    {
-     "tag": "Cassava",
-     "ph": "zim",
-     "mark": "CSVA",
-     "img": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/11/Strive-2.PNG",
-     "h": "Cassava reportedly seeks up to $1bn for Nvidia chips to power African AI",
-     "s": "Reported ask of Middle East and US backers; no deal announced",
-     "m": "Billionaires.Africa · 17 Nov"
     }
    ]
   },
@@ -443,10 +465,10 @@
     {
      "tag": "Afrobeats",
      "ph": "afro",
-     "mark": "CORNER",
-     "h": "Afrobeats meets amapiano at The Cornershop in Shoreditch",
-     "s": "123 Shoreditch High St · free before midnight (limited) then £11 general",
-     "m": "Fri 11 Dec · 22:00 to 04:00"
+     "mark": "TRAPEZE",
+     "h": "Afrobeats and amapiano night at Trapeze Bar in Shoreditch",
+     "s": "Trapeze Bar, EC2A 3HX · tickets via Skiddle, table packages from £100",
+     "m": "Sat 12 Dec · 22:00 to 04:00"
     },
     {
      "tag": "Tech",
@@ -461,6 +483,15 @@
   "collector": {
    "title": "Watches and fragrance",
    "items": [
+    {
+     "tag": "Auction",
+     "ph": "auction",
+     "mark": "PHILLIP",
+     "img": "https://www.hautetime.com/wp-content/uploads/2026/12/07091957/phillips-new-york-watch-auction-xv-results-lead.webp",
+     "h": "Phillips New York watch sale makes a record $110.1m with all 196 lots sold",
+     "s": "F.P. Journe Tourbillon Souverain Souscription No. 13 led at $8.83m",
+     "m": "Haute Time · 8 Dec"
+    },
     {
      "tag": "Auction",
      "ph": "auction",
@@ -501,14 +532,6 @@
      "h": "Maison Nesrine bottles an evening on the Bosphorus",
      "s": "IST 20:18 Eau de Parfum, $220 for 50ml, bergamot and sea salt over plum and oud",
      "m": "NewBeauty · 30 Nov"
-    },
-    {
-     "tag": "Auction",
-     "ph": "auction",
-     "h": "Phillips Geneva XXIV makes CHF 92m, the first live watch sale past $100m",
-     "s": "Top lot an F.P. Journe platinum Résonance Régence at CHF 8.68m",
-     "m": "WatchPro · 10 Nov",
-     "img": "https://www.watchpro.com/cloud/2026/11/10/r_V1_Grey_JPEG-large.jpg"
     }
    ]
   },
