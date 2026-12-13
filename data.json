@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T06:18:00Z",
+ "asOf": "2026-12-13T06:12:00Z",
  "weather": [
   {
    "city": "London",
@@ -121,17 +121,17 @@
   }
  ],
  "markets": {
-  "date": "4 Dec close",
+  "date": "11 Dec close",
   "rows": [
    {
     "n": "FTSE 100",
-    "v": "10,976.26",
-    "c": 0.46
+    "v": "10,780.28",
+    "c": -0.89
    },
    {
     "n": "S&P 500",
-    "v": "7,297.07",
-    "c": -1.47
+    "v": "7,066.17",
+    "c": 0.28
    },
    {
     "n": "JSE All Share (18 Nov)",
@@ -139,12 +139,12 @@
     "c": -3.66
    },
    {
-    "n": "Gold $/oz",
+    "n": "Gold $/oz (4 Dec)",
     "v": "3,751",
     "c": 0.04
    },
    {
-    "n": "Brent $/bbl",
+    "n": "Brent $/bbl (4 Dec)",
     "v": "90.51",
     "c": -2.6
    }
@@ -217,14 +217,14 @@
   "after": "Man United at home, weekend of 19 Dec"
  },
  "lakers": {
-  "pos": "Tied at the top in the West",
-  "rec": "18–5",
-  "last": "Lakers 117–113 at Thunder",
+  "pos": "West standing to be confirmed",
+  "rec": "18–6",
+  "last": "Lost 119–120 to Utah Jazz at home",
   "next": {
-   "opp": "Utah Jazz at home",
-   "when": "2026-12-11T03:00:00Z"
+   "opp": "New Orleans Pelicans at home",
+   "when": "2026-12-15T03:00:00Z"
   },
-  "after": "Fixture to be confirmed"
+  "after": "Timberwolves away, Wed 16 Dec (ET)"
  },
  "zim": [
   {
@@ -254,20 +254,28 @@
  ],
  "fixtures": [
   {
-   "label": "Harlequins",
-   "a": "Ospreys",
-   "b": "Harlequins",
-   "start": "2026-12-12T13:00:00Z",
-   "mins": 100,
-   "comp": "Challenge Cup"
-  },
-  {
    "label": "Arsenal",
    "a": "Arsenal",
    "b": "Bournemouth",
    "start": "2026-12-13T14:00:00Z",
    "mins": 115,
    "comp": "Premier League"
+  },
+  {
+   "label": "Lakers",
+   "a": "Lakers",
+   "b": "Pelicans",
+   "start": "2026-12-15T03:00:00Z",
+   "mins": 150,
+   "comp": "NBA"
+  },
+  {
+   "label": "Lakers",
+   "a": "Timberwolves",
+   "b": "Lakers",
+   "start": "2026-12-17T02:30:00Z",
+   "mins": 150,
+   "comp": "NBA"
   },
   {
    "label": "Harlequins",
