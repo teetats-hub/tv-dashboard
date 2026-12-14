@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T06:12:00Z",
+ "asOf": "2026-12-14T06:15:00Z",
  "weather": [
   {
    "city": "London",
@@ -200,21 +200,21 @@
  ],
  "arsenal": {
   "pos": "1st",
-  "pts": 31,
-  "rec": "9 won, 4 draws, 1 lost",
+  "pts": 34,
+  "rec": "10 won, 4 draws, 1 lost",
   "form": [
    "D",
    "D",
    "D",
-   "D",
-   "L"
+   "L",
+   "W"
   ],
-  "last": "Lost 2–4 to Real Madrid in the Champions League",
+  "last": "Beat Bournemouth 4–1 at home in the Premier League",
   "next": {
-   "opp": "Bournemouth at home, Premier League",
-   "when": "2026-12-13T14:00:00Z"
+   "opp": "Man United at home, Premier League",
+   "when": "2026-12-19T15:00:00Z"
   },
-  "after": "Man United at home, weekend of 19 Dec"
+  "after": "Crystal Palace away, Sat 26 Dec"
  },
  "lakers": {
   "pos": "West standing to be confirmed",
@@ -253,14 +253,6 @@
   }
  ],
  "fixtures": [
-  {
-   "label": "Arsenal",
-   "a": "Arsenal",
-   "b": "Bournemouth",
-   "start": "2026-12-13T14:00:00Z",
-   "mins": 115,
-   "comp": "Premier League"
-  },
   {
    "label": "Lakers",
    "a": "Lakers",
@@ -306,44 +298,44 @@
   {
    "pos": 1,
    "t": "Arsenal",
-   "p": 14,
-   "gd": 10,
-   "pts": 31
+   "p": 15,
+   "gd": 13,
+   "pts": 34
   },
   {
    "pos": 2,
    "t": "Man City",
-   "p": 14,
+   "p": 15,
    "gd": 10,
-   "pts": 27
+   "pts": 28
   },
   {
    "pos": 3,
    "t": "Liverpool",
-   "p": 14,
+   "p": 15,
    "gd": 6,
-   "pts": 25
+   "pts": 26
   },
   {
    "pos": 4,
+   "t": "Brentford",
+   "p": 15,
+   "gd": 15,
+   "pts": 25
+  },
+  {
+   "pos": 5,
    "t": "Brighton",
    "p": 14,
    "gd": 16,
    "pts": 24
   },
   {
-   "pos": 5,
-   "t": "Leeds",
-   "p": 14,
-   "gd": 7,
-   "pts": 23
-  },
-  {
    "pos": 6,
-   "t": "Brentford",
-   "p": 14,
-   "gd": 13,
-   "pts": 22
+   "t": "Leeds",
+   "p": 15,
+   "gd": 7,
+   "pts": 24
   }
  ],
  "feature": {
