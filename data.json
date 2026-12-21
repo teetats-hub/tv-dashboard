@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20T06:30:00Z",
+ "asOf": "2026-12-21T06:15:00Z",
  "weather": [
   {
    "city": "London",
@@ -196,21 +196,21 @@
  ],
  "arsenal": {
   "pos": "1st",
-  "pts": 34,
-  "rec": "10 won, 4 draws, 1 lost",
+  "pts": 37,
+  "rec": "11 won, 4 draws, 1 lost",
   "form": [
    "D",
    "D",
-   "D",
    "L",
+   "W",
    "W"
   ],
-  "last": "Beat Bournemouth 4–1 at home in the Premier League",
+  "last": "Beat Man United 3–2 at home in the Premier League",
   "next": {
-   "opp": "Man United at home, Premier League",
-   "when": "2026-12-20T16:30:00Z"
+   "opp": "Crystal Palace away, Premier League",
+   "when": "2026-12-26T15:00:00Z"
   },
-  "after": "Crystal Palace away, Sat 26 Dec"
+  "after": "To be confirmed"
  },
  "lakers": {
   "pos": "2nd in the West",
@@ -250,18 +250,10 @@
  ],
  "fixtures": [
   {
-   "label": "Harlequins",
-   "a": "Bristol Bears",
-   "b": "Harlequins",
-   "start": "2026-12-20T15:00:00Z",
-   "mins": 100,
-   "comp": "Gallagher Prem"
-  },
-  {
    "label": "Arsenal",
-   "a": "Arsenal",
-   "b": "Man United",
-   "start": "2026-12-20T16:30:00Z",
+   "a": "Crystal Palace",
+   "b": "Arsenal",
+   "start": "2026-12-26T15:00:00Z",
    "mins": 115,
    "comp": "Premier League"
   },
@@ -280,15 +272,23 @@
    "start": "2027-01-02T17:30:00Z",
    "mins": 100,
    "comp": "Gallagher Prem"
+  },
+  {
+   "label": "Harlequins",
+   "a": "Edinburgh",
+   "b": "Harlequins",
+   "start": "2027-01-09T13:00:00Z",
+   "mins": 100,
+   "comp": "Challenge Cup"
   }
  ],
  "pl": [
   {
    "pos": 1,
    "t": "Arsenal",
-   "p": 15,
-   "gd": 13,
-   "pts": 34
+   "p": 16,
+   "gd": 14,
+   "pts": 37
   },
   {
    "pos": 2,
@@ -299,17 +299,17 @@
   },
   {
    "pos": 3,
+   "t": "Brighton",
+   "p": 16,
+   "gd": 21,
+   "pts": 30
+  },
+  {
+   "pos": 4,
    "t": "Liverpool",
    "p": 16,
    "gd": 7,
    "pts": 29
-  },
-  {
-   "pos": 4,
-   "t": "Brighton",
-   "p": 15,
-   "gd": 17,
-   "pts": 27
   },
   {
    "pos": 5,
