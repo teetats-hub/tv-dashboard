@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21T06:15:00Z",
+ "asOf": "2026-12-22T06:11:00Z",
  "weather": [
   {
    "city": "London",
@@ -208,7 +208,7 @@
   "last": "Beat Man United 3–2 at home in the Premier League",
   "next": {
    "opp": "Crystal Palace away, Premier League",
-   "when": "2026-12-26T15:00:00Z"
+   "when": "2026-12-27T19:00:00Z"
   },
   "after": "To be confirmed"
  },
@@ -253,7 +253,7 @@
    "label": "Arsenal",
    "a": "Crystal Palace",
    "b": "Arsenal",
-   "start": "2026-12-26T15:00:00Z",
+   "start": "2026-12-27T19:00:00Z",
    "mins": 115,
    "comp": "Premier League"
   },
@@ -274,10 +274,26 @@
    "comp": "Gallagher Prem"
   },
   {
+   "label": "Zimbabwe",
+   "a": "India",
+   "b": "Zimbabwe",
+   "start": "2027-01-03T08:30:00Z",
+   "mins": 480,
+   "comp": "ODI"
+  },
+  {
    "label": "Harlequins",
    "a": "Edinburgh",
    "b": "Harlequins",
    "start": "2027-01-09T13:00:00Z",
+   "mins": 100,
+   "comp": "Challenge Cup"
+  },
+  {
+   "label": "Harlequins",
+   "a": "Harlequins",
+   "b": "Toulon",
+   "start": "2027-01-15T20:00:00Z",
    "mins": 100,
    "comp": "Challenge Cup"
   }
